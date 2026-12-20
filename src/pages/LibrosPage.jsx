@@ -1,53 +1,42 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
+import { useDispatch, useSelector } from 'react-redux'
 import { useSearchParams } from 'react-router'
-import { fetchLibros } from '../api/libros.js'
 import GeneroSection from '../components/GeneroSection.jsx'
-
-function agruparPorGenero(libros) {
-  return libros.reduce((grupos, libro) => {
-    grupos[libro.genero] = [...(grupos[libro.genero] ?? []), libro]
-    return grupos
-  }, {})
-}
+import {
+  cargarLibros,
+  selectGeneros,
+  selectLibros,
+  selectLibrosError,
+  selectLibrosPorGenero,
+  selectLibrosStatus,
+  selectResumenCopias,
+} from '../store/librosSlice.js'
 
 export default function LibrosPage() {
-  const [libros, setLibros] = useState([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState(null)
+  const dispatch = useDispatch()
   const [searchParams, setSearchParams] = useSearchParams()
   const generoSeleccionado = searchParams.get('genero') ?? ''
 
+  const libros = useSelector(selectLibros)
+  const status = useSelector(selectLibrosStatus)
+  const error = useSelector(selectLibrosError)
+  const generos = useSelector(selectGeneros)
+  const grupos = useSelector((state) => selectLibrosPorGenero(state, generoSeleccionado))
+  const resumen = useSelector((state) => selectResumenCopias(state, generoSeleccionado))
+
   useEffect(() => {
-    let cancelled = false
-
-    async function load() {
-      setLoading(true)
-      setError(null)
-      try {
-        const data = await fetchLibros()
-        if (!cancelled) setLibros(data)
-      } catch (err) {
-        if (!cancelled) setError(err.message)
-      } finally {
-        if (!cancelled) setLoading(false)
-      }
-    }
-
-    load()
-    return () => {
-      cancelled = true
-    }
-  }, [])
+    dispatch(cargarLibros())
+  }, [dispatch])
 
   function handleGeneroChange(genero) {
     setSearchParams(genero ? { genero } : {})
   }
 
-  if (loading) {
+  if (status === 'idle' || status === 'loading') {
     return <p className="text-slate-400">Cargando libros…</p>
   }
 
-  if (error) {
+  if (status === 'failed') {
     return (
       <p className="rounded-md border border-red-500/30 bg-red-500/10 px-4 py-3 text-red-300">
         {error}
@@ -63,19 +52,6 @@ export default function LibrosPage() {
     )
   }
 
-  const generos = [...new Set(libros.map((l) => l.genero))].sort()
-  const librosFiltrados = generoSeleccionado
-    ? libros.filter((l) => l.genero === generoSeleccionado)
-    : libros
-  const grupos = agruparPorGenero(librosFiltrados)
-
-  const copiasTotales = librosFiltrados.reduce((sum, l) => sum + l.copiasTotales, 0)
-  const copiasDisponibles = librosFiltrados.reduce(
-    (sum, l) => sum + l.copiasDisponibles,
-    0,
-  )
-  const copiasPrestadas = copiasTotales - copiasDisponibles
-
   return (
     <section>
       <div className="mb-6">
@@ -89,20 +65,20 @@ export default function LibrosPage() {
         <div className="rounded-lg border border-slate-800 bg-slate-900 px-4 py-3">
           <dt className="text-xs uppercase tracking-wide text-slate-400">Títulos</dt>
           <dd className="text-2xl font-semibold text-slate-100">
-            {librosFiltrados.length}
+            {resumen.titulos}
           </dd>
         </div>
         <div className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3">
           <dt className="text-xs uppercase tracking-wide text-emerald-300">
             Copias disponibles
           </dt>
-          <dd className="text-2xl font-semibold text-emerald-400">{copiasDisponibles}</dd>
+          <dd className="text-2xl font-semibold text-emerald-400">{resumen.disponibles}</dd>
         </div>
         <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-3">
           <dt className="text-xs uppercase tracking-wide text-amber-300">
             Copias prestadas
           </dt>
-          <dd className="text-2xl font-semibold text-amber-400">{copiasPrestadas}</dd>
+          <dd className="text-2xl font-semibold text-amber-400">{resumen.prestadas}</dd>
         </div>
       </dl>
 
