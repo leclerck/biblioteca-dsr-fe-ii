@@ -18,11 +18,6 @@ cypress/videos
 cypress/screenshots
 cypress/downloads
 
-# Coverage
-coverage
-coverage-e2e
-.nyc_output
-
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

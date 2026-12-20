@@ -1,0 +1,7279 @@
+{
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/apollo/client.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/apollo/client.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 28
+        },
+        "end": {
+          "line": 5,
+          "column": 2
+        }
+      }
+    },
+    "fnMap": {},
+    "branchMap": {},
+    "s": {
+      "0": 10
+    },
+    "f": {},
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/apollo/client.js"
+      ],
+      "mappings": "AAAA,SAAS,cAAc,eAAe,gBAAgB;AAEtD,OAAO,MAAM,eAAe,IAAI,aAAa;CAC3C,MAAM,IAAI,SAAS,EAAE,KAAK,WAAW,CAAC;CACtC,OAAO,IAAI,cAAc;AAC3B,CAAC"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "5deedf4e6a7c6662953c385b674ca46907242865"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/handleResponse.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/handleResponse.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 14
+        },
+        "end": {
+          "line": 2,
+          "column": 53
+        }
+      },
+      "1": {
+        "start": {
+          "line": 2,
+          "column": 48
+        },
+        "end": {
+          "line": 2,
+          "column": 52
+        }
+      },
+      "2": {
+        "start": {
+          "line": 3,
+          "column": 1
+        },
+        "end": {
+          "line": 6,
+          "column": 2
+        }
+      },
+      "3": {
+        "start": {
+          "line": 4,
+          "column": 18
+        },
+        "end": {
+          "line": 4,
+          "column": 69
+        }
+      },
+      "4": {
+        "start": {
+          "line": 5,
+          "column": 2
+        },
+        "end": {
+          "line": 5,
+          "column": 27
+        }
+      },
+      "5": {
+        "start": {
+          "line": 7,
+          "column": 1
+        },
+        "end": {
+          "line": 7,
+          "column": 13
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "handleResponse",
+        "decl": {
+          "start": {
+            "line": 1,
+            "column": 30
+          },
+          "end": {
+            "line": 1,
+            "column": 44
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 1,
+            "column": 55
+          },
+          "end": {
+            "line": 8,
+            "column": 1
+          }
+        },
+        "line": 1
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 2,
+            "column": 42
+          },
+          "end": {
+            "line": 2,
+            "column": 43
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 48
+          },
+          "end": {
+            "line": 2,
+            "column": 52
+          }
+        },
+        "line": 2
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 1
+          },
+          "end": {
+            "line": 6,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 3,
+              "column": 1
+            },
+            "end": {
+              "line": 6,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 3
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 18
+          },
+          "end": {
+            "line": 4,
+            "column": 69
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 18
+            },
+            "end": {
+              "line": 4,
+              "column": 31
+            }
+          },
+          {
+            "start": {
+              "line": 4,
+              "column": 35
+            },
+            "end": {
+              "line": 4,
+              "column": 69
+            }
+          }
+        ],
+        "line": 4
+      }
+    },
+    "s": {
+      "0": 8,
+      "1": 0,
+      "2": 8,
+      "3": 0,
+      "4": 0,
+      "5": 8
+    },
+    "f": {
+      "0": 8,
+      "1": 0
+    },
+    "b": {
+      "0": [
+        0,
+        8
+      ],
+      "1": [
+        0,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/handleResponse.js"
+      ],
+      "mappings": "AAAA,eAAe,eAAe,eAAe,UAAU;CACnD,MAAM,OAAO,MAAM,SAAS,KAAK,CAAC,CAAC,YAAY,IAAI;CACnD,IAAI,CAAC,SAAS,IAAI;EAChB,MAAM,UAAU,MAAM,WAAW;EACjC,MAAM,IAAI,MAAM,OAAO;CACzB;CACA,OAAO;AACX"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "581f88ce9d04eaf5b62bd6a3083a7c5305eab48c"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/libros.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/libros.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 18
+        },
+        "end": {
+          "line": 3,
+          "column": 44
+        }
+      },
+      "1": {
+        "start": {
+          "line": 4,
+          "column": 1
+        },
+        "end": {
+          "line": 4,
+          "column": 33
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 18
+        },
+        "end": {
+          "line": 7,
+          "column": 50
+        }
+      },
+      "3": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 8,
+          "column": 33
+        }
+      },
+      "4": {
+        "start": {
+          "line": 11,
+          "column": 18
+        },
+        "end": {
+          "line": 11,
+          "column": 62
+        }
+      },
+      "5": {
+        "start": {
+          "line": 12,
+          "column": 1
+        },
+        "end": {
+          "line": 12,
+          "column": 33
+        }
+      },
+      "6": {
+        "start": {
+          "line": 15,
+          "column": 18
+        },
+        "end": {
+          "line": 15,
+          "column": 55
+        }
+      },
+      "7": {
+        "start": {
+          "line": 16,
+          "column": 1
+        },
+        "end": {
+          "line": 16,
+          "column": 33
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "fetchLibros",
+        "decl": {
+          "start": {
+            "line": 2,
+            "column": 22
+          },
+          "end": {
+            "line": 2,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 2,
+            "column": 36
+          },
+          "end": {
+            "line": 5,
+            "column": 1
+          }
+        },
+        "line": 2
+      },
+      "1": {
+        "name": "fetchLibro",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 22
+          },
+          "end": {
+            "line": 6,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 37
+          },
+          "end": {
+            "line": 9,
+            "column": 1
+          }
+        },
+        "line": 6
+      },
+      "2": {
+        "name": "fetchCopias",
+        "decl": {
+          "start": {
+            "line": 10,
+            "column": 22
+          },
+          "end": {
+            "line": 10,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 43
+          },
+          "end": {
+            "line": 13,
+            "column": 1
+          }
+        },
+        "line": 10
+      },
+      "3": {
+        "name": "fetchCopia",
+        "decl": {
+          "start": {
+            "line": 14,
+            "column": 22
+          },
+          "end": {
+            "line": 14,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 14,
+            "column": 42
+          },
+          "end": {
+            "line": 17,
+            "column": 1
+          }
+        },
+        "line": 14
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 8,
+      "1": 8,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "f": {
+      "0": 8,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/libros.js"
+      ],
+      "mappings": "AAAA,OAAO,oBAAoB;AAE3B,OAAO,eAAe,cAAc;CAClC,MAAM,WAAW,MAAM,MAAM,aAAa;CAC1C,OAAO,eAAe,QAAQ;AAChC;AAEA,OAAO,eAAe,WAAW,IAAI;CACnC,MAAM,WAAW,MAAM,MAAM,eAAe,IAAI;CAChD,OAAO,eAAe,QAAQ;AAChC;AAEA,OAAO,eAAe,YAAY,SAAS;CACzC,MAAM,WAAW,MAAM,MAAM,eAAe,QAAQ,QAAQ;CAC5D,OAAO,eAAe,QAAQ;AAChC;AAEA,OAAO,eAAe,WAAW,SAAS;CACxC,MAAM,WAAW,MAAM,MAAM,eAAe,SAAS;CACrD,OAAO,eAAe,QAAQ;AAChC"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "dbc8ebaf11042256bbebdca800337ee7183ce7f7"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/librosSlice.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/librosSlice.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 28
+        },
+        "end": {
+          "line": 6,
+          "column": 4
+        }
+      },
+      "1": {
+        "start": {
+          "line": 3,
+          "column": 68
+        },
+        "end": {
+          "line": 3,
+          "column": 81
+        }
+      },
+      "2": {
+        "start": {
+          "line": 4,
+          "column": 20
+        },
+        "end": {
+          "line": 4,
+          "column": 37
+        }
+      },
+      "3": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 5,
+          "column": 55
+        }
+      },
+      "4": {
+        "start": {
+          "line": 7,
+          "column": 21
+        },
+        "end": {
+          "line": 11,
+          "column": 1
+        }
+      },
+      "5": {
+        "start": {
+          "line": 12,
+          "column": 20
+        },
+        "end": {
+          "line": 28,
+          "column": 2
+        }
+      },
+      "6": {
+        "start": {
+          "line": 17,
+          "column": 2
+        },
+        "end": {
+          "line": 26,
+          "column": 5
+        }
+      },
+      "7": {
+        "start": {
+          "line": 18,
+          "column": 3
+        },
+        "end": {
+          "line": 18,
+          "column": 28
+        }
+      },
+      "8": {
+        "start": {
+          "line": 19,
+          "column": 3
+        },
+        "end": {
+          "line": 19,
+          "column": 22
+        }
+      },
+      "9": {
+        "start": {
+          "line": 21,
+          "column": 3
+        },
+        "end": {
+          "line": 21,
+          "column": 30
+        }
+      },
+      "10": {
+        "start": {
+          "line": 22,
+          "column": 3
+        },
+        "end": {
+          "line": 22,
+          "column": 32
+        }
+      },
+      "11": {
+        "start": {
+          "line": 24,
+          "column": 3
+        },
+        "end": {
+          "line": 24,
+          "column": 27
+        }
+      },
+      "12": {
+        "start": {
+          "line": 25,
+          "column": 3
+        },
+        "end": {
+          "line": 25,
+          "column": 76
+        }
+      },
+      "13": {
+        "start": {
+          "line": 30,
+          "column": 28
+        },
+        "end": {
+          "line": 30,
+          "column": 57
+        }
+      },
+      "14": {
+        "start": {
+          "line": 30,
+          "column": 39
+        },
+        "end": {
+          "line": 30,
+          "column": 57
+        }
+      },
+      "15": {
+        "start": {
+          "line": 31,
+          "column": 34
+        },
+        "end": {
+          "line": 31,
+          "column": 64
+        }
+      },
+      "16": {
+        "start": {
+          "line": 31,
+          "column": 45
+        },
+        "end": {
+          "line": 31,
+          "column": 64
+        }
+      },
+      "17": {
+        "start": {
+          "line": 32,
+          "column": 33
+        },
+        "end": {
+          "line": 32,
+          "column": 62
+        }
+      },
+      "18": {
+        "start": {
+          "line": 32,
+          "column": 44
+        },
+        "end": {
+          "line": 32,
+          "column": 62
+        }
+      },
+      "19": {
+        "start": {
+          "line": 33,
+          "column": 24
+        },
+        "end": {
+          "line": 33,
+          "column": 45
+        }
+      },
+      "20": {
+        "start": {
+          "line": 33,
+          "column": 39
+        },
+        "end": {
+          "line": 33,
+          "column": 45
+        }
+      },
+      "21": {
+        "start": {
+          "line": 34,
+          "column": 29
+        },
+        "end": {
+          "line": 34,
+          "column": 121
+        }
+      },
+      "22": {
+        "start": {
+          "line": 34,
+          "column": 72
+        },
+        "end": {
+          "line": 34,
+          "column": 120
+        }
+      },
+      "23": {
+        "start": {
+          "line": 34,
+          "column": 102
+        },
+        "end": {
+          "line": 34,
+          "column": 110
+        }
+      },
+      "24": {
+        "start": {
+          "line": 35,
+          "column": 37
+        },
+        "end": {
+          "line": 35,
+          "column": 165
+        }
+      },
+      "25": {
+        "start": {
+          "line": 35,
+          "column": 105
+        },
+        "end": {
+          "line": 35,
+          "column": 164
+        }
+      },
+      "26": {
+        "start": {
+          "line": 35,
+          "column": 135
+        },
+        "end": {
+          "line": 35,
+          "column": 154
+        }
+      },
+      "27": {
+        "start": {
+          "line": 36,
+          "column": 37
+        },
+        "end": {
+          "line": 39,
+          "column": 7
+        }
+      },
+      "28": {
+        "start": {
+          "line": 36,
+          "column": 89
+        },
+        "end": {
+          "line": 39,
+          "column": 6
+        }
+      },
+      "29": {
+        "start": {
+          "line": 37,
+          "column": 1
+        },
+        "end": {
+          "line": 37,
+          "column": 63
+        }
+      },
+      "30": {
+        "start": {
+          "line": 38,
+          "column": 1
+        },
+        "end": {
+          "line": 38,
+          "column": 15
+        }
+      },
+      "31": {
+        "start": {
+          "line": 40,
+          "column": 35
+        },
+        "end": {
+          "line": 48,
+          "column": 2
+        }
+      },
+      "32": {
+        "start": {
+          "line": 41,
+          "column": 17
+        },
+        "end": {
+          "line": 41,
+          "column": 68
+        }
+      },
+      "33": {
+        "start": {
+          "line": 41,
+          "column": 43
+        },
+        "end": {
+          "line": 41,
+          "column": 64
+        }
+      },
+      "34": {
+        "start": {
+          "line": 42,
+          "column": 21
+        },
+        "end": {
+          "line": 42,
+          "column": 76
+        }
+      },
+      "35": {
+        "start": {
+          "line": 42,
+          "column": 47
+        },
+        "end": {
+          "line": 42,
+          "column": 72
+        }
+      },
+      "36": {
+        "start": {
+          "line": 43,
+          "column": 1
+        },
+        "end": {
+          "line": 47,
+          "column": 3
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "(anonymous_0)",
+        "decl": {
+          "start": {
+            "line": 3,
+            "column": 62
+          },
+          "end": {
+            "line": 3,
+            "column": 63
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 68
+          },
+          "end": {
+            "line": 3,
+            "column": 81
+          }
+        },
+        "line": 3
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 3,
+            "column": 96
+          },
+          "end": {
+            "line": 3,
+            "column": 97
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 117
+          },
+          "end": {
+            "line": 6,
+            "column": 1
+          }
+        },
+        "line": 3
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 16,
+            "column": 16
+          },
+          "end": {
+            "line": 16,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 16,
+            "column": 29
+          },
+          "end": {
+            "line": 27,
+            "column": 2
+          }
+        },
+        "line": 16
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 17,
+            "column": 40
+          },
+          "end": {
+            "line": 17,
+            "column": 41
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 17,
+            "column": 51
+          },
+          "end": {
+            "line": 20,
+            "column": 3
+          }
+        },
+        "line": 17
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 20,
+            "column": 37
+          },
+          "end": {
+            "line": 20,
+            "column": 38
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 20,
+            "column": 56
+          },
+          "end": {
+            "line": 23,
+            "column": 3
+          }
+        },
+        "line": 20
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 23,
+            "column": 36
+          },
+          "end": {
+            "line": 23,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 23,
+            "column": 55
+          },
+          "end": {
+            "line": 26,
+            "column": 3
+          }
+        },
+        "line": 23
+      },
+      "6": {
+        "name": "(anonymous_6)",
+        "decl": {
+          "start": {
+            "line": 30,
+            "column": 28
+          },
+          "end": {
+            "line": 30,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 30,
+            "column": 39
+          },
+          "end": {
+            "line": 30,
+            "column": 57
+          }
+        },
+        "line": 30
+      },
+      "7": {
+        "name": "(anonymous_7)",
+        "decl": {
+          "start": {
+            "line": 31,
+            "column": 34
+          },
+          "end": {
+            "line": 31,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 31,
+            "column": 45
+          },
+          "end": {
+            "line": 31,
+            "column": 64
+          }
+        },
+        "line": 31
+      },
+      "8": {
+        "name": "(anonymous_8)",
+        "decl": {
+          "start": {
+            "line": 32,
+            "column": 33
+          },
+          "end": {
+            "line": 32,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 32,
+            "column": 44
+          },
+          "end": {
+            "line": 32,
+            "column": 62
+          }
+        },
+        "line": 32
+      },
+      "9": {
+        "name": "(anonymous_9)",
+        "decl": {
+          "start": {
+            "line": 33,
+            "column": 24
+          },
+          "end": {
+            "line": 33,
+            "column": 25
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 33,
+            "column": 39
+          },
+          "end": {
+            "line": 33,
+            "column": 45
+          }
+        },
+        "line": 33
+      },
+      "10": {
+        "name": "(anonymous_10)",
+        "decl": {
+          "start": {
+            "line": 34,
+            "column": 60
+          },
+          "end": {
+            "line": 34,
+            "column": 61
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 34,
+            "column": 72
+          },
+          "end": {
+            "line": 34,
+            "column": 120
+          }
+        },
+        "line": 34
+      },
+      "11": {
+        "name": "(anonymous_11)",
+        "decl": {
+          "start": {
+            "line": 34,
+            "column": 95
+          },
+          "end": {
+            "line": 34,
+            "column": 96
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 34,
+            "column": 102
+          },
+          "end": {
+            "line": 34,
+            "column": 110
+          }
+        },
+        "line": 34
+      },
+      "12": {
+        "name": "(anonymous_12)",
+        "decl": {
+          "start": {
+            "line": 35,
+            "column": 85
+          },
+          "end": {
+            "line": 35,
+            "column": 86
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 35,
+            "column": 105
+          },
+          "end": {
+            "line": 35,
+            "column": 164
+          }
+        },
+        "line": 35
+      },
+      "13": {
+        "name": "(anonymous_13)",
+        "decl": {
+          "start": {
+            "line": 35,
+            "column": 128
+          },
+          "end": {
+            "line": 35,
+            "column": 129
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 35,
+            "column": 135
+          },
+          "end": {
+            "line": 35,
+            "column": 154
+          }
+        },
+        "line": 35
+      },
+      "14": {
+        "name": "(anonymous_14)",
+        "decl": {
+          "start": {
+            "line": 36,
+            "column": 77
+          },
+          "end": {
+            "line": 36,
+            "column": 78
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 36,
+            "column": 89
+          },
+          "end": {
+            "line": 39,
+            "column": 6
+          }
+        },
+        "line": 36
+      },
+      "15": {
+        "name": "(anonymous_15)",
+        "decl": {
+          "start": {
+            "line": 36,
+            "column": 103
+          },
+          "end": {
+            "line": 36,
+            "column": 104
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 36,
+            "column": 122
+          },
+          "end": {
+            "line": 39,
+            "column": 1
+          }
+        },
+        "line": 36
+      },
+      "16": {
+        "name": "(anonymous_16)",
+        "decl": {
+          "start": {
+            "line": 40,
+            "column": 75
+          },
+          "end": {
+            "line": 40,
+            "column": 76
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 40,
+            "column": 87
+          },
+          "end": {
+            "line": 48,
+            "column": 1
+          }
+        },
+        "line": 40
+      },
+      "17": {
+        "name": "(anonymous_17)",
+        "decl": {
+          "start": {
+            "line": 41,
+            "column": 31
+          },
+          "end": {
+            "line": 41,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 41,
+            "column": 43
+          },
+          "end": {
+            "line": 41,
+            "column": 64
+          }
+        },
+        "line": 41
+      },
+      "18": {
+        "name": "(anonymous_18)",
+        "decl": {
+          "start": {
+            "line": 42,
+            "column": 35
+          },
+          "end": {
+            "line": 42,
+            "column": 36
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 42,
+            "column": 47
+          },
+          "end": {
+            "line": 42,
+            "column": 72
+          }
+        },
+        "line": 42
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 8
+          },
+          "end": {
+            "line": 5,
+            "column": 54
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 5,
+              "column": 8
+            },
+            "end": {
+              "line": 5,
+              "column": 28
+            }
+          },
+          {
+            "start": {
+              "line": 5,
+              "column": 32
+            },
+            "end": {
+              "line": 5,
+              "column": 54
+            }
+          }
+        ],
+        "line": 5
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 25,
+            "column": 17
+          },
+          "end": {
+            "line": 25,
+            "column": 75
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 25,
+              "column": 17
+            },
+            "end": {
+              "line": 25,
+              "column": 37
+            }
+          },
+          {
+            "start": {
+              "line": 25,
+              "column": 41
+            },
+            "end": {
+              "line": 25,
+              "column": 75
+            }
+          }
+        ],
+        "line": 25
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 35,
+            "column": 105
+          },
+          "end": {
+            "line": 35,
+            "column": 164
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 35,
+              "column": 114
+            },
+            "end": {
+              "line": 35,
+              "column": 155
+            }
+          },
+          {
+            "start": {
+              "line": 35,
+              "column": 158
+            },
+            "end": {
+              "line": 35,
+              "column": 164
+            }
+          }
+        ],
+        "line": 35
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 37,
+            "column": 28
+          },
+          "end": {
+            "line": 37,
+            "column": 54
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 37,
+              "column": 28
+            },
+            "end": {
+              "line": 37,
+              "column": 48
+            }
+          },
+          {
+            "start": {
+              "line": 37,
+              "column": 52
+            },
+            "end": {
+              "line": 37,
+              "column": 54
+            }
+          }
+        ],
+        "line": 37
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 8,
+      "2": 18,
+      "3": 18,
+      "4": 10,
+      "5": 10,
+      "6": 10,
+      "7": 8,
+      "8": 8,
+      "9": 8,
+      "10": 8,
+      "11": 0,
+      "12": 0,
+      "13": 10,
+      "14": 99,
+      "15": 10,
+      "16": 34,
+      "17": 10,
+      "18": 34,
+      "19": 10,
+      "20": 33,
+      "21": 10,
+      "22": 16,
+      "23": 160,
+      "24": 10,
+      "25": 17,
+      "26": 100,
+      "27": 10,
+      "28": 17,
+      "29": 122,
+      "30": 122,
+      "31": 10,
+      "32": 17,
+      "33": 122,
+      "34": 17,
+      "35": 122,
+      "36": 17
+    },
+    "f": {
+      "0": 8,
+      "1": 18,
+      "2": 10,
+      "3": 8,
+      "4": 8,
+      "5": 0,
+      "6": 99,
+      "7": 34,
+      "8": 34,
+      "9": 33,
+      "10": 16,
+      "11": 160,
+      "12": 17,
+      "13": 100,
+      "14": 17,
+      "15": 122,
+      "16": 17,
+      "17": 122,
+      "18": 122
+    },
+    "b": {
+      "0": [
+        18,
+        10
+      ],
+      "1": [
+        0,
+        0
+      ],
+      "2": [
+        9,
+        8
+      ],
+      "3": [
+        122,
+        20
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/librosSlice.js"
+      ],
+      "mappings": "AAAA,SAAS,kBAAkB,gBAAgB,mBAAmB;AAC9D,SAAS,mBAAmB;AAE5B,OAAO,MAAM,eAAe,iBAC1B,uBACM,YAAY,GAClB,EAEE,YAAY,GAAG,EAAE,eAAe;CAC9B,MAAM,EAAE,WAAW,SAAS,CAAC,CAAC;CAC9B,OAAO,WAAW,aAAa,WAAW;AAC5C,EACF,CACF;AAEA,MAAM,eAAe;CACnB,OAAO,CAAC;CACR,QAAQ;CACR,OAAO;AACT;AAEA,MAAM,cAAc,YAAY;CAC9B,MAAM;CACN;CACA,UAAU,CAAC;CACX,gBAAgB,YAAY;EAC1B,QACG,QAAQ,aAAa,UAAU,UAAU;GACxC,MAAM,SAAS;GACf,MAAM,QAAQ;EAChB,CAAC,CAAC,CACD,QAAQ,aAAa,YAAY,OAAO,WAAW;GAClD,MAAM,SAAS;GACf,MAAM,QAAQ,OAAO;EACvB,CAAC,CAAC,CACD,QAAQ,aAAa,WAAW,OAAO,WAAW;GACjD,MAAM,SAAS;GACf,MAAM,QAAQ,OAAO,MAAM,WAAW;EACxC,CAAC;CACL;AACF,CAAC;AAED,eAAe,YAAY;AAE3B,OAAO,MAAM,gBAAgB,UAAU,MAAM,OAAO;AACpD,OAAO,MAAM,sBAAsB,UAAU,MAAM,OAAO;AAC1D,OAAO,MAAM,qBAAqB,UAAU,MAAM,OAAO;AAEzD,MAAM,mBAAmB,GAAG,WAAW;AAEvC,OAAO,MAAM,gBAAgB,eAAe,CAAC,YAAY,IAAI,WAC3D,CAAC,GAAG,IAAI,IAAI,OAAO,KAAK,MAAM,EAAE,MAAM,CAAC,CAAC,CAAC,CAAC,KAAK,CACjD;AAEA,OAAO,MAAM,wBAAwB,eACnC,CAAC,cAAc,eAAe,IAC7B,QAAQ,WAAY,SAAS,OAAO,QAAQ,MAAM,EAAE,WAAW,MAAM,IAAI,MAC5E;AAEA,OAAO,MAAM,wBAAwB,eACnC,CAAC,qBAAqB,IACrB,WACC,OAAO,QAAQ,QAAQ,UAAU;CAC/B,OAAO,MAAM,UAAU,CAAC,GAAI,OAAO,MAAM,WAAW,CAAC,GAAI,KAAK;CAC9D,OAAO;AACT,GAAG,CAAC,CAAC,CACT;AAEA,OAAO,MAAM,sBAAsB,eACjC,CAAC,qBAAqB,IACrB,WAAW;CACV,MAAM,UAAU,OAAO,QAAQ,KAAK,MAAM,MAAM,EAAE,eAAe,CAAC;CAClE,MAAM,cAAc,OAAO,QAAQ,KAAK,MAAM,MAAM,EAAE,mBAAmB,CAAC;CAC1E,OAAO;EACL,SAAS,OAAO;EAChB;EACA,WAAW,UAAU;CACvB;AACF,CACF"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "ebd9bb69e87e78c0c913254dc9b0531d56566828"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/index.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/index.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 21
+        },
+        "end": {
+          "line": 3,
+          "column": 75
+        }
+      }
+    },
+    "fnMap": {},
+    "branchMap": {},
+    "s": {
+      "0": 10
+    },
+    "f": {},
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/store/index.js"
+      ],
+      "mappings": "AAAA,SAAS,sBAAsB;AAC/B,OAAO,mBAAmB;AAE1B,OAAO,MAAM,QAAQ,eAAe,EAClC,SAAS,EACP,QAAQ,cACV,EACF,CAAC"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "f2beb811596d649fa3222f2452cf263888fe0672"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/Layout.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/Layout.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 19
+        },
+        "end": {
+          "line": 2,
+          "column": 125
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 52,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "Layout",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 24
+          },
+          "end": {
+            "line": 4,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 33
+          },
+          "end": {
+            "line": 53,
+            "column": 1
+          }
+        },
+        "line": 4
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 10,
+      "1": 20
+    },
+    "f": {
+      "0": 20
+    },
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/Layout.jsx"
+      ],
+      "mappings": "AAAA,SAAS,MAAM,cAAc;;;AAE7B,eAAe,SAAS,SAAS;CAC/B,OACE,wBAAC,OAAD;EAAK,WAAU;YAAf,CACE,wBAAC,UAAD;GAAQ,WAAU;aAChB,wBAAC,OAAD;IAAK,WAAU;cAAf,CACE,wBAAC,MAAD;KAAM,IAAG;KAAI,WAAU;eAAsD;IAEvE;;;;cACN,wBAAC,QAAD;KAAM,WAAU;eAAyB;IAAqB;;;;YAC3D;;;;;;EACC;;;;YACR,wBAAC,QAAD;GAAM,WAAU;aACd,wBAAC,QAAD,CAAS;;;;;EACL;;;;UACH;;;;;;AAET"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "47c27ad932736e2c45301876b67593e982964c9c"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/utils/generos.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/utils/generos.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 1,
+          "column": 21
+        },
+        "end": {
+          "line": 6,
+          "column": 1
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 8,
+          "column": 62
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "getGeneroClassName",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 16
+          },
+          "end": {
+            "line": 7,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 43
+          },
+          "end": {
+            "line": 9,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 8
+          },
+          "end": {
+            "line": 8,
+            "column": 61
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 8,
+              "column": 8
+            },
+            "end": {
+              "line": 8,
+              "column": 28
+            }
+          },
+          {
+            "start": {
+              "line": 8,
+              "column": 32
+            },
+            "end": {
+              "line": 8,
+              "column": 61
+            }
+          }
+        ],
+        "line": 8
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 290
+    },
+    "f": {
+      "0": 290
+    },
+    "b": {
+      "0": [
+        290,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/utils/generos.js"
+      ],
+      "mappings": "AAAA,MAAM,eAAe;CACnB,QAAQ;CACR,QAAQ;CACR,QAAQ;CACR,UAAU;AACZ;AAEA,OAAO,SAAS,mBAAmB,QAAQ;CACzC,OAAO,aAAa,WAAW;AACjC"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "3029d2e1bdae54d1085904202ed04c5a329ee550"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/LibroCard.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/LibroCard.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 128
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 73
+        },
+        "end": {
+          "line": 6,
+          "column": 78
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 25
+        },
+        "end": {
+          "line": 7,
+          "column": 58
+        }
+      },
+      "3": {
+        "start": {
+          "line": 8,
+          "column": 30
+        },
+        "end": {
+          "line": 8,
+          "column": 93
+        }
+      },
+      "4": {
+        "start": {
+          "line": 9,
+          "column": 1
+        },
+        "end": {
+          "line": 116,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "LibroCard",
+        "decl": {
+          "start": {
+            "line": 5,
+            "column": 24
+          },
+          "end": {
+            "line": 5,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 45
+          },
+          "end": {
+            "line": 117,
+            "column": 1
+          }
+        },
+        "line": 5
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 30
+          },
+          "end": {
+            "line": 8,
+            "column": 93
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 8,
+              "column": 50
+            },
+            "end": {
+              "line": 8,
+              "column": 89
+            }
+          },
+          {
+            "start": {
+              "line": 8,
+              "column": 92
+            },
+            "end": {
+              "line": 8,
+              "column": 93
+            }
+          }
+        ],
+        "line": 8
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 282,
+      "2": 282,
+      "3": 282,
+      "4": 282
+    },
+    "f": {
+      "0": 282
+    },
+    "b": {
+      "0": [
+        282,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/LibroCard.jsx"
+      ],
+      "mappings": "AAAA,SAAS,YAAY;AACrB,SAAS,0BAA0B;;;AAEnC,eAAe,SAAS,UAAU,EAAE,SAAS;CAC3C,MAAM,EAAE,IAAI,QAAQ,OAAO,QAAQ,eAAe,sBAAsB;CACxE,MAAM,kBAAkB,gBAAgB;CACxC,MAAM,uBACJ,gBAAgB,IAAK,oBAAoB,gBAAiB,MAAM;CAElE,OACE,wBAAC,MAAD;EACE,IAAI,WAAW;EACf,WAAU;YAFZ;GAIE,wBAAC,OAAD;IAAK,WAAU;cAAf,CACE,wBAAC,MAAD;KAAI,WAAU;eAAwC;IAAW;;;;cACjE,wBAAC,QAAD;KACE,WAAW,kDAAkD,mBAAmB,MAAM;eAErF;IACG;;;;YACH;;;;;;GACL,wBAAC,KAAD;IAAG,WAAU;cAA+B;GAAS;;;;;GAErD,wBAAC,OAAD;IAAK,WAAU;cAAf,CACE,wBAAC,OAAD;KAAK,WAAU;eACb,wBAAC,OAAD;MACE,WAAU;MACV,OAAO,EAAE,OAAO,GAAG,qBAAqB,GAAG;KAC5C;;;;;IACE;;;;cACL,wBAAC,MAAD;KAAI,WAAU;eAAd,CACE,wBAAC,OAAD,aACE,wBAAC,MAAD;MAAI,WAAU;gBAAiB;KAAe;;;;eAC9C,wBAAC,MAAD;MAAI,WAAU;gBAAkC;KAAsB;;;;aACnE;;;;eACL,wBAAC,OAAD;MAAK,WAAU;gBAAf,CACE,wBAAC,MAAD;OAAI,WAAU;iBAAiB;MAAa;;;;gBAC5C,wBAAC,MAAD;OAAI,WAAU;iBAAgC;MAAoB;;;;cAC/D;;;;;aACH;;;;;YACD;;;;;;EACD;;;;;;AAEV"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "f27fc9b4135935e3e3a7036fbaa0fc7a14610433"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/GeneroSection.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/GeneroSection.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 3,
+          "column": 19
+        },
+        "end": {
+          "line": 3,
+          "column": 132
+        }
+      },
+      "1": {
+        "start": {
+          "line": 5,
+          "column": 26
+        },
+        "end": {
+          "line": 5,
+          "column": 28
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 29
+        },
+        "end": {
+          "line": 7,
+          "column": 40
+        }
+      },
+      "3": {
+        "start": {
+          "line": 8,
+          "column": 22
+        },
+        "end": {
+          "line": 8,
+          "column": 66
+        }
+      },
+      "4": {
+        "start": {
+          "line": 9,
+          "column": 16
+        },
+        "end": {
+          "line": 9,
+          "column": 42
+        }
+      },
+      "5": {
+        "start": {
+          "line": 10,
+          "column": 18
+        },
+        "end": {
+          "line": 10,
+          "column": 66
+        }
+      },
+      "6": {
+        "start": {
+          "line": 11,
+          "column": 1
+        },
+        "end": {
+          "line": 104,
+          "column": 10
+        }
+      },
+      "7": {
+        "start": {
+          "line": 45,
+          "column": 54
+        },
+        "end": {
+          "line": 49,
+          "column": 12
+        }
+      },
+      "8": {
+        "start": {
+          "line": 60,
+          "column": 21
+        },
+        "end": {
+          "line": 60,
+          "column": 44
+        }
+      },
+      "9": {
+        "start": {
+          "line": 60,
+          "column": 38
+        },
+        "end": {
+          "line": 60,
+          "column": 43
+        }
+      },
+      "10": {
+        "start": {
+          "line": 84,
+          "column": 21
+        },
+        "end": {
+          "line": 84,
+          "column": 44
+        }
+      },
+      "11": {
+        "start": {
+          "line": 84,
+          "column": 38
+        },
+        "end": {
+          "line": 84,
+          "column": 43
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "GeneroSection",
+        "decl": {
+          "start": {
+            "line": 6,
+            "column": 24
+          },
+          "end": {
+            "line": 6,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 6,
+            "column": 58
+          },
+          "end": {
+            "line": 105,
+            "column": 1
+          }
+        },
+        "line": 6
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 45,
+            "column": 27
+          },
+          "end": {
+            "line": 45,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 45,
+            "column": 54
+          },
+          "end": {
+            "line": 49,
+            "column": 12
+          }
+        },
+        "line": 45
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 60,
+            "column": 15
+          },
+          "end": {
+            "line": 60,
+            "column": 16
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 60,
+            "column": 21
+          },
+          "end": {
+            "line": 60,
+            "column": 44
+          }
+        },
+        "line": 60
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 60,
+            "column": 31
+          },
+          "end": {
+            "line": 60,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 60,
+            "column": 38
+          },
+          "end": {
+            "line": 60,
+            "column": 43
+          }
+        },
+        "line": 60
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 84,
+            "column": 15
+          },
+          "end": {
+            "line": 84,
+            "column": 16
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 84,
+            "column": 21
+          },
+          "end": {
+            "line": 84,
+            "column": 44
+          }
+        },
+        "line": 84
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 84,
+            "column": 31
+          },
+          "end": {
+            "line": 84,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 84,
+            "column": 38
+          },
+          "end": {
+            "line": 84,
+            "column": 43
+          }
+        },
+        "line": 84
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 55,
+            "column": 3
+          },
+          "end": {
+            "line": 98,
+            "column": 11
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 55,
+              "column": 3
+            },
+            "end": {
+              "line": 55,
+              "column": 19
+            }
+          },
+          {
+            "start": {
+              "line": 55,
+              "column": 39
+            },
+            "end": {
+              "line": 98,
+              "column": 11
+            }
+          }
+        ],
+        "line": 55
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 10,
+      "2": 54,
+      "3": 54,
+      "4": 54,
+      "5": 54,
+      "6": 54,
+      "7": 282,
+      "8": 1,
+      "9": 2,
+      "10": 1,
+      "11": 2
+    },
+    "f": {
+      "0": 54,
+      "1": 282,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 2
+    },
+    "b": {
+      "0": [
+        54,
+        22
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/components/GeneroSection.jsx"
+      ],
+      "mappings": "AAAA,SAAS,gBAAgB;AACzB,OAAO,eAAe;;;AAEtB,MAAM,oBAAoB;AAE1B,eAAe,SAAS,cAAc,EAAE,QAAQ,UAAU;CACxD,MAAM,CAAC,QAAQ,aAAa,SAAS,CAAC;CAEtC,MAAM,eAAe,KAAK,KAAK,OAAO,SAAS,iBAAiB;CAChE,MAAM,SAAS,SAAS;CACxB,MAAM,WAAW,OAAO,MAAM,QAAQ,SAAS,iBAAiB;CAEhE,OACE,wBAAC,WAAD;EAAS,WAAU;YAAnB;GACE,wBAAC,OAAD;IAAK,WAAU;cAAf,CACE,wBAAC,MAAD;KAAI,WAAU;eAAwC;IAAW;;;;cACjE,wBAAC,KAAD;KAAG,WAAU;eAAb;MAAsC;MACzB,SAAS;MAAE;MAAE,SAAS,SAAS;MAAO;MAAK,OAAO;KAC5D;;;;;YACA;;;;;;GAEL,wBAAC,OAAD;IAAK,WAAU;cACZ,SAAS,KAAK,UACb,wBAAC,WAAD,EAAiC,MAAQ,GAAzB,MAAM;;;;WAAmB,CAC1C;GACE;;;;;GAEJ,eAAe,KACd,wBAAC,OAAD;IAAK,WAAU;cAAf;KACE,wBAAC,UAAD;MACE,MAAK;MACL,eAAe,WAAW,MAAM,IAAI,CAAC;MACrC,UAAU,WAAW;MACrB,WAAU;gBACX;KAEO;;;;;KACR,wBAAC,QAAD;MAAM,WAAU;gBAAhB;OAAiC;OACvB,SAAS;OAAE;OAAK;MACpB;;;;;;KACN,wBAAC,UAAD;MACE,MAAK;MACL,eAAe,WAAW,MAAM,IAAI,CAAC;MACrC,UAAU,UAAU,eAAe;MACnC,WAAU;gBACX;KAEO;;;;;IACL;;;;;;EAEA;;;;;;AAEb"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "d1bc34f96542caef9b5ddc1d7874257821779015"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibrosPage.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibrosPage.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 6,
+          "column": 19
+        },
+        "end": {
+          "line": 6,
+          "column": 124
+        }
+      },
+      "1": {
+        "start": {
+          "line": 9,
+          "column": 18
+        },
+        "end": {
+          "line": 9,
+          "column": 31
+        }
+      },
+      "2": {
+        "start": {
+          "line": 10,
+          "column": 41
+        },
+        "end": {
+          "line": 10,
+          "column": 58
+        }
+      },
+      "3": {
+        "start": {
+          "line": 11,
+          "column": 28
+        },
+        "end": {
+          "line": 11,
+          "column": 60
+        }
+      },
+      "4": {
+        "start": {
+          "line": 12,
+          "column": 16
+        },
+        "end": {
+          "line": 12,
+          "column": 41
+        }
+      },
+      "5": {
+        "start": {
+          "line": 13,
+          "column": 16
+        },
+        "end": {
+          "line": 13,
+          "column": 47
+        }
+      },
+      "6": {
+        "start": {
+          "line": 14,
+          "column": 15
+        },
+        "end": {
+          "line": 14,
+          "column": 45
+        }
+      },
+      "7": {
+        "start": {
+          "line": 15,
+          "column": 17
+        },
+        "end": {
+          "line": 15,
+          "column": 43
+        }
+      },
+      "8": {
+        "start": {
+          "line": 16,
+          "column": 16
+        },
+        "end": {
+          "line": 16,
+          "column": 88
+        }
+      },
+      "9": {
+        "start": {
+          "line": 16,
+          "column": 39
+        },
+        "end": {
+          "line": 16,
+          "column": 87
+        }
+      },
+      "10": {
+        "start": {
+          "line": 17,
+          "column": 17
+        },
+        "end": {
+          "line": 17,
+          "column": 87
+        }
+      },
+      "11": {
+        "start": {
+          "line": 17,
+          "column": 40
+        },
+        "end": {
+          "line": 17,
+          "column": 86
+        }
+      },
+      "12": {
+        "start": {
+          "line": 18,
+          "column": 1
+        },
+        "end": {
+          "line": 20,
+          "column": 16
+        }
+      },
+      "13": {
+        "start": {
+          "line": 19,
+          "column": 2
+        },
+        "end": {
+          "line": 19,
+          "column": 27
+        }
+      },
+      "14": {
+        "start": {
+          "line": 22,
+          "column": 2
+        },
+        "end": {
+          "line": 22,
+          "column": 44
+        }
+      },
+      "15": {
+        "start": {
+          "line": 24,
+          "column": 1
+        },
+        "end": {
+          "line": 33,
+          "column": 2
+        }
+      },
+      "16": {
+        "start": {
+          "line": 25,
+          "column": 2
+        },
+        "end": {
+          "line": 32,
+          "column": 11
+        }
+      },
+      "17": {
+        "start": {
+          "line": 34,
+          "column": 1
+        },
+        "end": {
+          "line": 43,
+          "column": 2
+        }
+      },
+      "18": {
+        "start": {
+          "line": 35,
+          "column": 2
+        },
+        "end": {
+          "line": 42,
+          "column": 11
+        }
+      },
+      "19": {
+        "start": {
+          "line": 44,
+          "column": 1
+        },
+        "end": {
+          "line": 60,
+          "column": 2
+        }
+      },
+      "20": {
+        "start": {
+          "line": 45,
+          "column": 2
+        },
+        "end": {
+          "line": 59,
+          "column": 11
+        }
+      },
+      "21": {
+        "start": {
+          "line": 61,
+          "column": 1
+        },
+        "end": {
+          "line": 205,
+          "column": 10
+        }
+      },
+      "22": {
+        "start": {
+          "line": 164,
+          "column": 19
+        },
+        "end": {
+          "line": 164,
+          "column": 48
+        }
+      },
+      "23": {
+        "start": {
+          "line": 165,
+          "column": 4
+        },
+        "end": {
+          "line": 175,
+          "column": 13
+        }
+      },
+      "24": {
+        "start": {
+          "line": 167,
+          "column": 20
+        },
+        "end": {
+          "line": 167,
+          "column": 46
+        }
+      },
+      "25": {
+        "start": {
+          "line": 193,
+          "column": 72
+        },
+        "end": {
+          "line": 200,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "LibrosPage",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 24
+          },
+          "end": {
+            "line": 8,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 37
+          },
+          "end": {
+            "line": 206,
+            "column": 1
+          }
+        },
+        "line": 8
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 16,
+            "column": 28
+          },
+          "end": {
+            "line": 16,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 16,
+            "column": 39
+          },
+          "end": {
+            "line": 16,
+            "column": 87
+          }
+        },
+        "line": 16
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 17,
+            "column": 29
+          },
+          "end": {
+            "line": 17,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 17,
+            "column": 40
+          },
+          "end": {
+            "line": 17,
+            "column": 86
+          }
+        },
+        "line": 17
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 18,
+            "column": 11
+          },
+          "end": {
+            "line": 18,
+            "column": 12
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 18,
+            "column": 17
+          },
+          "end": {
+            "line": 20,
+            "column": 2
+          }
+        },
+        "line": 18
+      },
+      "4": {
+        "name": "handleGeneroChange",
+        "decl": {
+          "start": {
+            "line": 21,
+            "column": 10
+          },
+          "end": {
+            "line": 21,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 21,
+            "column": 37
+          },
+          "end": {
+            "line": 23,
+            "column": 2
+          }
+        },
+        "line": 21
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 163,
+            "column": 34
+          },
+          "end": {
+            "line": 163,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 163,
+            "column": 46
+          },
+          "end": {
+            "line": 176,
+            "column": 4
+          }
+        },
+        "line": 163
+      },
+      "6": {
+        "name": "(anonymous_6)",
+        "decl": {
+          "start": {
+            "line": 167,
+            "column": 14
+          },
+          "end": {
+            "line": 167,
+            "column": 15
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 167,
+            "column": 20
+          },
+          "end": {
+            "line": 167,
+            "column": 46
+          }
+        },
+        "line": 167
+      },
+      "7": {
+        "name": "(anonymous_7)",
+        "decl": {
+          "start": {
+            "line": 193,
+            "column": 44
+          },
+          "end": {
+            "line": 193,
+            "column": 45
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 193,
+            "column": 72
+          },
+          "end": {
+            "line": 200,
+            "column": 10
+          }
+        },
+        "line": 193
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 11,
+            "column": 28
+          },
+          "end": {
+            "line": 11,
+            "column": 60
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 11,
+              "column": 28
+            },
+            "end": {
+              "line": 11,
+              "column": 54
+            }
+          },
+          {
+            "start": {
+              "line": 11,
+              "column": 58
+            },
+            "end": {
+              "line": 11,
+              "column": 60
+            }
+          }
+        ],
+        "line": 11
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 22,
+            "column": 18
+          },
+          "end": {
+            "line": 22,
+            "column": 42
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 22,
+              "column": 27
+            },
+            "end": {
+              "line": 22,
+              "column": 37
+            }
+          },
+          {
+            "start": {
+              "line": 22,
+              "column": 40
+            },
+            "end": {
+              "line": 22,
+              "column": 42
+            }
+          }
+        ],
+        "line": 22
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 24,
+            "column": 1
+          },
+          "end": {
+            "line": 33,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 24,
+              "column": 1
+            },
+            "end": {
+              "line": 33,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 24
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 24,
+            "column": 5
+          },
+          "end": {
+            "line": 24,
+            "column": 46
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 24,
+              "column": 5
+            },
+            "end": {
+              "line": 24,
+              "column": 22
+            }
+          },
+          {
+            "start": {
+              "line": 24,
+              "column": 26
+            },
+            "end": {
+              "line": 24,
+              "column": 46
+            }
+          }
+        ],
+        "line": 24
+      },
+      "4": {
+        "loc": {
+          "start": {
+            "line": 34,
+            "column": 1
+          },
+          "end": {
+            "line": 43,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 34,
+              "column": 1
+            },
+            "end": {
+              "line": 43,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 34
+      },
+      "5": {
+        "loc": {
+          "start": {
+            "line": 44,
+            "column": 1
+          },
+          "end": {
+            "line": 60,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 44,
+              "column": 1
+            },
+            "end": {
+              "line": 60,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 44
+      },
+      "6": {
+        "loc": {
+          "start": {
+            "line": 169,
+            "column": 75
+          },
+          "end": {
+            "line": 169,
+            "column": 185
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 169,
+              "column": 84
+            },
+            "end": {
+              "line": 169,
+              "column": 110
+            }
+          },
+          {
+            "start": {
+              "line": 169,
+              "column": 113
+            },
+            "end": {
+              "line": 169,
+              "column": 185
+            }
+          }
+        ],
+        "line": 169
+      },
+      "7": {
+        "loc": {
+          "start": {
+            "line": 170,
+            "column": 15
+          },
+          "end": {
+            "line": 170,
+            "column": 32
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 170,
+              "column": 15
+            },
+            "end": {
+              "line": 170,
+              "column": 21
+            }
+          },
+          {
+            "start": {
+              "line": 170,
+              "column": 25
+            },
+            "end": {
+              "line": 170,
+              "column": 32
+            }
+          }
+        ],
+        "line": 170
+      },
+      "8": {
+        "loc": {
+          "start": {
+            "line": 171,
+            "column": 7
+          },
+          "end": {
+            "line": 171,
+            "column": 24
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 171,
+              "column": 7
+            },
+            "end": {
+              "line": 171,
+              "column": 13
+            }
+          },
+          {
+            "start": {
+              "line": 171,
+              "column": 17
+            },
+            "end": {
+              "line": 171,
+              "column": 24
+            }
+          }
+        ],
+        "line": 171
+      },
+      "9": {
+        "loc": {
+          "start": {
+            "line": 182,
+            "column": 2
+          },
+          "end": {
+            "line": 200,
+            "column": 11
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 182,
+              "column": 53
+            },
+            "end": {
+              "line": 193,
+              "column": 10
+            }
+          },
+          {
+            "start": {
+              "line": 193,
+              "column": 13
+            },
+            "end": {
+              "line": 200,
+              "column": 11
+            }
+          }
+        ],
+        "line": 182
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 54,
+      "2": 54,
+      "3": 54,
+      "4": 54,
+      "5": 54,
+      "6": 54,
+      "7": 54,
+      "8": 54,
+      "9": 79,
+      "10": 54,
+      "11": 79,
+      "12": 54,
+      "13": 18,
+      "14": 2,
+      "15": 54,
+      "16": 32,
+      "17": 22,
+      "18": 0,
+      "19": 22,
+      "20": 0,
+      "21": 22,
+      "22": 110,
+      "23": 110,
+      "24": 2,
+      "25": 50
+    },
+    "f": {
+      "0": 54,
+      "1": 79,
+      "2": 79,
+      "3": 18,
+      "4": 2,
+      "5": 110,
+      "6": 2,
+      "7": 50
+    },
+    "b": {
+      "0": [
+        54,
+        26
+      ],
+      "1": [
+        1,
+        1
+      ],
+      "2": [
+        32,
+        22
+      ],
+      "3": [
+        54,
+        38
+      ],
+      "4": [
+        0,
+        22
+      ],
+      "5": [
+        0,
+        22
+      ],
+      "6": [
+        20,
+        90
+      ],
+      "7": [
+        110,
+        22
+      ],
+      "8": [
+        110,
+        22
+      ],
+      "9": [
+        2,
+        20
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibrosPage.jsx"
+      ],
+      "mappings": "AAAA,SAAS,iBAAiB;AAC1B,SAAS,aAAa,mBAAmB;AACzC,SAAS,uBAAuB;AAChC,OAAO,mBAAmB;AAC1B,SACE,cACA,eACA,cACA,mBACA,uBACA,oBACA,2BACK;;;AAEP,eAAe,SAAS,aAAa;CACnC,MAAM,WAAW,YAAY;CAC7B,MAAM,CAAC,cAAc,mBAAmB,gBAAgB;CACxD,MAAM,qBAAqB,aAAa,IAAI,QAAQ,KAAK;CAEzD,MAAM,SAAS,YAAY,YAAY;CACvC,MAAM,SAAS,YAAY,kBAAkB;CAC7C,MAAM,QAAQ,YAAY,iBAAiB;CAC3C,MAAM,UAAU,YAAY,aAAa;CACzC,MAAM,SAAS,aAAa,UAAU,sBAAsB,OAAO,kBAAkB,CAAC;CACtF,MAAM,UAAU,aAAa,UAAU,oBAAoB,OAAO,kBAAkB,CAAC;CAErF,gBAAgB;EACd,SAAS,aAAa,CAAC;CACzB,GAAG,CAAC,QAAQ,CAAC;CAEb,SAAS,mBAAmB,QAAQ;EAClC,gBAAgB,SAAS,EAAE,OAAO,IAAI,CAAC,CAAC;CAC1C;CAEA,IAAI,WAAW,UAAU,WAAW,WAAW;EAC7C,OAAO,wBAAC,KAAD;GAAG,WAAU;aAAiB;EAAmB;;;;;CAC1D;CAEA,IAAI,WAAW,UAAU;EACvB,OACE,wBAAC,KAAD;GAAG,WAAU;aACV;EACA;;;;;CAEP;CAEA,IAAI,OAAO,WAAW,GAAG;EACvB,OACE,wBAAC,OAAD;GAAK,WAAU;aACb,wBAAC,KAAD;IAAG,WAAU;cAAiB;GAAoC;;;;;EAC/D;;;;;CAET;CAEA,OACE,wBAAC,WAAD;EACE,wBAAC,OAAD;GAAK,WAAU;aAAf,CACE,wBAAC,MAAD;IAAI,WAAU;cAAwC;GAAY;;;;aAClE,wBAAC,KAAD;IAAG,WAAU;cAAsB;GAEhC;;;;WACA;;;;;;EAEL,wBAAC,MAAD;GAAI,WAAU;aAAd;IACE,wBAAC,OAAD;KAAK,WAAU;eAAf,CACE,wBAAC,MAAD;MAAI,WAAU;gBAAiD;KAAW;;;;eAC1E,wBAAC,MAAD;MAAI,WAAU;gBACX,QAAQ;KACP;;;;aACD;;;;;;IACL,wBAAC,OAAD;KAAK,WAAU;eAAf,CACE,wBAAC,MAAD;MAAI,WAAU;gBAAmD;KAE7D;;;;eACJ,wBAAC,MAAD;MAAI,WAAU;gBAA2C,QAAQ;KAAgB;;;;aAC9E;;;;;;IACL,wBAAC,OAAD;KAAK,WAAU;eAAf,CACE,wBAAC,MAAD;MAAI,WAAU;gBAAiD;KAE3D;;;;eACJ,wBAAC,MAAD;MAAI,WAAU;gBAAyC,QAAQ;KAAc;;;;aAC1E;;;;;;GACH;;;;;;EAEJ,wBAAC,OAAD;GAAK,WAAU;GAA4B,MAAK;GAAQ,cAAW;aAChE,CAAC,IAAI,GAAG,OAAO,CAAC,CAAC,KAAK,WAAW;IAChC,MAAM,SAAS,WAAW;IAC1B,OACE,wBAAC,UAAD;KAEE,MAAK;KACL,eAAe,mBAAmB,MAAM;KACxC,gBAAc;KACd,WAAW,2DACT,SACI,6BACA;eAGL,UAAU;IACL,GAXD,UAAU;;;;WAWT;GAEZ,CAAC;EACE;;;;;EAEJ,OAAO,KAAK,MAAM,CAAC,CAAC,WAAW,IAC9B,wBAAC,KAAD;GAAG,WAAU;aAAb;IAA8F;IACjE;IAAmB;GAC7C;;;;;aAEH,OAAO,KAAK,MAAM,CAAC,CAChB,KAAK,CAAC,CACN,KAAK,WACJ,wBAAC,eAAD;GAAoC;GAAQ,QAAQ,OAAO;EAAU,GAAjD;;;;SAAiD,CACtE;CAEE;;;;;AAEb"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "51b8c4e706de6a890e61f91949f74a90257cd07b"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/queries.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/queries.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 2,
+          "column": 27
+        },
+        "end": {
+          "line": 27,
+          "column": 1
+        }
+      },
+      "1": {
+        "start": {
+          "line": 28,
+          "column": 28
+        },
+        "end": {
+          "line": 53,
+          "column": 1
+        }
+      },
+      "2": {
+        "start": {
+          "line": 54,
+          "column": 29
+        },
+        "end": {
+          "line": 62,
+          "column": 1
+        }
+      },
+      "3": {
+        "start": {
+          "line": 63,
+          "column": 30
+        },
+        "end": {
+          "line": 71,
+          "column": 1
+        }
+      },
+      "4": {
+        "start": {
+          "line": 72,
+          "column": 30
+        },
+        "end": {
+          "line": 93,
+          "column": 1
+        }
+      },
+      "5": {
+        "start": {
+          "line": 94,
+          "column": 31
+        },
+        "end": {
+          "line": 116,
+          "column": 1
+        }
+      },
+      "6": {
+        "start": {
+          "line": 117,
+          "column": 28
+        },
+        "end": {
+          "line": 124,
+          "column": 1
+        }
+      },
+      "7": {
+        "start": {
+          "line": 125,
+          "column": 27
+        },
+        "end": {
+          "line": 132,
+          "column": 1
+        }
+      }
+    },
+    "fnMap": {},
+    "branchMap": {},
+    "s": {
+      "0": 10,
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "5": 10,
+      "6": 10,
+      "7": 10
+    },
+    "f": {},
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/queries.js"
+      ],
+      "mappings": "AAAA,SAAS,WAAW;AAEpB,OAAO,MAAM,cAAc,GAAG;;;;;;;;;;;;;;;;;;;;;;;;;;AA0B9B,OAAO,MAAM,eAAe,GAAG;;;;;;;;;;;;;;;;;;;;;;;;;;AA0B/B,OAAO,MAAM,gBAAgB,GAAG;;;;;;;;;AAShC,OAAO,MAAM,iBAAiB,GAAG;;;;;;;;;AAU/B,OAAO,MAAM,iBAAiB,GAAG;;;;;;;;;;;;;;;;;;;;;;AAuBnC,OAAO,MAAM,kBAAkB,GAAG;;;;;;;;;;;;;;;;;;;;;;;AAuBlC,OAAO,MAAM,eAAe,GAAG;;;;;;;;AAQ/B,OAAO,MAAM,cAAc,GAAG"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "cbf0867f7452bf24a9f4fa8629d288d366e5f6cb"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibroDetailPage.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibroDetailPage.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 129
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 29
+        },
+        "end": {
+          "line": 10,
+          "column": 1
+        }
+      },
+      "2": {
+        "start": {
+          "line": 12,
+          "column": 20
+        },
+        "end": {
+          "line": 12,
+          "column": 29
+        }
+      },
+      "3": {
+        "start": {
+          "line": 13,
+          "column": 1
+        },
+        "end": {
+          "line": 24,
+          "column": 4
+        }
+      },
+      "4": {
+        "start": {
+          "line": 13,
+          "column": 26
+        },
+        "end": {
+          "line": 13,
+          "column": 40
+        }
+      },
+      "5": {
+        "start": {
+          "line": 14,
+          "column": 22
+        },
+        "end": {
+          "line": 14,
+          "column": 36
+        }
+      },
+      "6": {
+        "start": {
+          "line": 15,
+          "column": 17
+        },
+        "end": {
+          "line": 18,
+          "column": 3
+        }
+      },
+      "7": {
+        "start": {
+          "line": 19,
+          "column": 2
+        },
+        "end": {
+          "line": 22,
+          "column": 5
+        }
+      },
+      "8": {
+        "start": {
+          "line": 23,
+          "column": 2
+        },
+        "end": {
+          "line": 23,
+          "column": 37
+        }
+      },
+      "9": {
+        "start": {
+          "line": 25,
+          "column": 1
+        },
+        "end": {
+          "line": 25,
+          "column": 33
+        }
+      },
+      "10": {
+        "start": {
+          "line": 28,
+          "column": 1
+        },
+        "end": {
+          "line": 36,
+          "column": 10
+        }
+      },
+      "11": {
+        "start": {
+          "line": 39,
+          "column": 16
+        },
+        "end": {
+          "line": 39,
+          "column": 27
+        }
+      },
+      "12": {
+        "start": {
+          "line": 40,
+          "column": 18
+        },
+        "end": {
+          "line": 40,
+          "column": 31
+        }
+      },
+      "13": {
+        "start": {
+          "line": 41,
+          "column": 18
+        },
+        "end": {
+          "line": 41,
+          "column": 31
+        }
+      },
+      "14": {
+        "start": {
+          "line": 42,
+          "column": 34
+        },
+        "end": {
+          "line": 42,
+          "column": 78
+        }
+      },
+      "15": {
+        "start": {
+          "line": 44,
+          "column": 2
+        },
+        "end": {
+          "line": 45,
+          "column": 20
+        }
+      },
+      "16": {
+        "start": {
+          "line": 44,
+          "column": 34
+        },
+        "end": {
+          "line": 44,
+          "column": 48
+        }
+      },
+      "17": {
+        "start": {
+          "line": 45,
+          "column": 7
+        },
+        "end": {
+          "line": 45,
+          "column": 20
+        }
+      },
+      "18": {
+        "start": {
+          "line": 47,
+          "column": 1
+        },
+        "end": {
+          "line": 56,
+          "column": 2
+        }
+      },
+      "19": {
+        "start": {
+          "line": 48,
+          "column": 2
+        },
+        "end": {
+          "line": 55,
+          "column": 11
+        }
+      },
+      "20": {
+        "start": {
+          "line": 57,
+          "column": 1
+        },
+        "end": {
+          "line": 77,
+          "column": 2
+        }
+      },
+      "21": {
+        "start": {
+          "line": 58,
+          "column": 2
+        },
+        "end": {
+          "line": 76,
+          "column": 11
+        }
+      },
+      "22": {
+        "start": {
+          "line": 78,
+          "column": 15
+        },
+        "end": {
+          "line": 78,
+          "column": 26
+        }
+      },
+      "23": {
+        "start": {
+          "line": 79,
+          "column": 1
+        },
+        "end": {
+          "line": 99,
+          "column": 2
+        }
+      },
+      "24": {
+        "start": {
+          "line": 80,
+          "column": 2
+        },
+        "end": {
+          "line": 98,
+          "column": 11
+        }
+      },
+      "25": {
+        "start": {
+          "line": 100,
+          "column": 27
+        },
+        "end": {
+          "line": 100,
+          "column": 87
+        }
+      },
+      "26": {
+        "start": {
+          "line": 100,
+          "column": 54
+        },
+        "end": {
+          "line": 100,
+          "column": 79
+        }
+      },
+      "27": {
+        "start": {
+          "line": 101,
+          "column": 25
+        },
+        "end": {
+          "line": 101,
+          "column": 64
+        }
+      },
+      "28": {
+        "start": {
+          "line": 102,
+          "column": 22
+        },
+        "end": {
+          "line": 102,
+          "column": 55
+        }
+      },
+      "29": {
+        "start": {
+          "line": 103,
+          "column": 1
+        },
+        "end": {
+          "line": 308,
+          "column": 10
+        }
+      },
+      "30": {
+        "start": {
+          "line": 231,
+          "column": 71
+        },
+        "end": {
+          "line": 298,
+          "column": 11
+        }
+      },
+      "31": {
+        "start": {
+          "line": 252,
+          "column": 74
+        },
+        "end": {
+          "line": 287,
+          "column": 14
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "agruparPrestatarios",
+        "decl": {
+          "start": {
+            "line": 11,
+            "column": 9
+          },
+          "end": {
+            "line": 11,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 11,
+            "column": 37
+          },
+          "end": {
+            "line": 26,
+            "column": 1
+          }
+        },
+        "line": 11
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 15
+          },
+          "end": {
+            "line": 13,
+            "column": 16
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 26
+          },
+          "end": {
+            "line": 13,
+            "column": 40
+          }
+        },
+        "line": 13
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 13,
+            "column": 50
+          },
+          "end": {
+            "line": 13,
+            "column": 51
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 13,
+            "column": 61
+          },
+          "end": {
+            "line": 24,
+            "column": 2
+          }
+        },
+        "line": 13
+      },
+      "3": {
+        "name": "VolverLink",
+        "decl": {
+          "start": {
+            "line": 27,
+            "column": 9
+          },
+          "end": {
+            "line": 27,
+            "column": 19
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 27,
+            "column": 22
+          },
+          "end": {
+            "line": 37,
+            "column": 1
+          }
+        },
+        "line": 27
+      },
+      "4": {
+        "name": "LibroDetailPage",
+        "decl": {
+          "start": {
+            "line": 38,
+            "column": 24
+          },
+          "end": {
+            "line": 38,
+            "column": 39
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 38,
+            "column": 42
+          },
+          "end": {
+            "line": 309,
+            "column": 1
+          }
+        },
+        "line": 38
+      },
+      "5": {
+        "name": "handleVolver",
+        "decl": {
+          "start": {
+            "line": 43,
+            "column": 10
+          },
+          "end": {
+            "line": 43,
+            "column": 22
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 43,
+            "column": 25
+          },
+          "end": {
+            "line": 46,
+            "column": 2
+          }
+        },
+        "line": 43
+      },
+      "6": {
+        "name": "(anonymous_6)",
+        "decl": {
+          "start": {
+            "line": 100,
+            "column": 47
+          },
+          "end": {
+            "line": 100,
+            "column": 48
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 100,
+            "column": 54
+          },
+          "end": {
+            "line": 100,
+            "column": 79
+          }
+        },
+        "line": 100
+      },
+      "7": {
+        "name": "(anonymous_7)",
+        "decl": {
+          "start": {
+            "line": 231,
+            "column": 30
+          },
+          "end": {
+            "line": 231,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 231,
+            "column": 71
+          },
+          "end": {
+            "line": 298,
+            "column": 11
+          }
+        },
+        "line": 231
+      },
+      "8": {
+        "name": "(anonymous_8)",
+        "decl": {
+          "start": {
+            "line": 252,
+            "column": 27
+          },
+          "end": {
+            "line": 252,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 252,
+            "column": 74
+          },
+          "end": {
+            "line": 287,
+            "column": 14
+          }
+        },
+        "line": 252
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 15,
+            "column": 17
+          },
+          "end": {
+            "line": 18,
+            "column": 3
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 15,
+              "column": 17
+            },
+            "end": {
+              "line": 15,
+              "column": 43
+            }
+          },
+          {
+            "start": {
+              "line": 15,
+              "column": 47
+            },
+            "end": {
+              "line": 18,
+              "column": 3
+            }
+          }
+        ],
+        "line": 15
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 44,
+            "column": 2
+          },
+          "end": {
+            "line": 45,
+            "column": 20
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 44,
+              "column": 2
+            },
+            "end": {
+              "line": 45,
+              "column": 20
+            }
+          },
+          {
+            "start": {
+              "line": 45,
+              "column": 7
+            },
+            "end": {
+              "line": 45,
+              "column": 20
+            }
+          }
+        ],
+        "line": 44
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 47,
+            "column": 1
+          },
+          "end": {
+            "line": 56,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 47,
+              "column": 1
+            },
+            "end": {
+              "line": 56,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 47
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 57,
+            "column": 1
+          },
+          "end": {
+            "line": 77,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 57,
+              "column": 1
+            },
+            "end": {
+              "line": 77,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 57
+      },
+      "4": {
+        "loc": {
+          "start": {
+            "line": 79,
+            "column": 1
+          },
+          "end": {
+            "line": 99,
+            "column": 2
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 79,
+              "column": 1
+            },
+            "end": {
+              "line": 99,
+              "column": 2
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 79
+      },
+      "5": {
+        "loc": {
+          "start": {
+            "line": 222,
+            "column": 2
+          },
+          "end": {
+            "line": 303,
+            "column": 10
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 222,
+              "column": 46
+            },
+            "end": {
+              "line": 229,
+              "column": 10
+            }
+          },
+          {
+            "start": {
+              "line": 229,
+              "column": 29
+            },
+            "end": {
+              "line": 303,
+              "column": 10
+            }
+          }
+        ],
+        "line": 222
+      },
+      "6": {
+        "loc": {
+          "start": {
+            "line": 276,
+            "column": 73
+          },
+          "end": {
+            "line": 276,
+            "column": 143
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 276,
+              "column": 73
+            },
+            "end": {
+              "line": 276,
+              "column": 110
+            }
+          },
+          {
+            "start": {
+              "line": 276,
+              "column": 114
+            },
+            "end": {
+              "line": 276,
+              "column": 143
+            }
+          }
+        ],
+        "line": 276
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 10,
+      "2": 8,
+      "3": 8,
+      "4": 14,
+      "5": 8,
+      "6": 8,
+      "7": 8,
+      "8": 8,
+      "9": 8,
+      "10": 2,
+      "11": 20,
+      "12": 20,
+      "13": 20,
+      "14": 20,
+      "15": 1,
+      "16": 0,
+      "17": 1,
+      "18": 20,
+      "19": 10,
+      "20": 10,
+      "21": 0,
+      "22": 10,
+      "23": 10,
+      "24": 2,
+      "25": 8,
+      "26": 14,
+      "27": 8,
+      "28": 8,
+      "29": 8,
+      "30": 8,
+      "31": 8
+    },
+    "f": {
+      "0": 8,
+      "1": 14,
+      "2": 8,
+      "3": 2,
+      "4": 20,
+      "5": 1,
+      "6": 14,
+      "7": 8,
+      "8": 8
+    },
+    "b": {
+      "0": [
+        8,
+        8
+      ],
+      "1": [
+        0,
+        1
+      ],
+      "2": [
+        10,
+        10
+      ],
+      "3": [
+        0,
+        10
+      ],
+      "4": [
+        2,
+        8
+      ],
+      "5": [
+        2,
+        6
+      ],
+      "6": [
+        8,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/pages/LibroDetailPage.jsx"
+      ],
+      "mappings": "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"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "7c97e74a23eb65e6ea3a6749163e180f6538893b"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/App.jsx": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/App.jsx",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 19
+        },
+        "end": {
+          "line": 5,
+          "column": 111
+        }
+      },
+      "1": {
+        "start": {
+          "line": 8,
+          "column": 1
+        },
+        "end": {
+          "line": 63,
+          "column": 10
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "App",
+        "decl": {
+          "start": {
+            "line": 7,
+            "column": 24
+          },
+          "end": {
+            "line": 7,
+            "column": 27
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 7,
+            "column": 30
+          },
+          "end": {
+            "line": 64,
+            "column": 1
+          }
+        },
+        "line": 7
+      }
+    },
+    "branchMap": {},
+    "s": {
+      "0": 10,
+      "1": 20
+    },
+    "f": {
+      "0": 20
+    },
+    "b": {},
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/App.jsx"
+      ],
+      "mappings": "AAAA,SAAS,UAAU,OAAO,cAAc;AACxC,OAAO,YAAY;AACnB,OAAO,gBAAgB;AACvB,OAAO,qBAAqB;;;AAE5B,eAAe,SAAS,MAAM;CAC5B,OACE,wBAAC,QAAD,YACE,wBAAC,OAAD;EAAO,SAAS,wBAAC,QAAD,CAAS;;;;;YAAzB;GACE,wBAAC,OAAD;IAAO;IAAM,SAAS,wBAAC,YAAD,CAAa;;;;;GAAI;;;;;GACvC,wBAAC,OAAD;IAAO,MAAK;IAAa,SAAS,wBAAC,iBAAD,CAAkB;;;;;GAAI;;;;;GACxD,wBAAC,OAAD;IAAO,MAAK;IAAI,SAAS,wBAAC,UAAD;KAAU,IAAG;KAAI;IAAS;;;;;GAAI;;;;;EAClD;;;;;UACD;;;;;AAEZ"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "b99a027a19a1f131aa011190f63ba63e82f536ee"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/data.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/data.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 1,
+          "column": 25
+        },
+        "end": {
+          "line": 5,
+          "column": 1
+        }
+      },
+      "1": {
+        "start": {
+          "line": 6,
+          "column": 22
+        },
+        "end": {
+          "line": 6,
+          "column": 48
+        }
+      },
+      "2": {
+        "start": {
+          "line": 7,
+          "column": 17
+        },
+        "end": {
+          "line": 28,
+          "column": 1
+        }
+      },
+      "3": {
+        "start": {
+          "line": 29,
+          "column": 15
+        },
+        "end": {
+          "line": 170,
+          "column": 1
+        }
+      },
+      "4": {
+        "start": {
+          "line": 171,
+          "column": 15
+        },
+        "end": {
+          "line": 288,
+          "column": 1
+        }
+      },
+      "5": {
+        "start": {
+          "line": 289,
+          "column": 18
+        },
+        "end": {
+          "line": 338,
+          "column": 1
+        }
+      },
+      "6": {
+        "start": {
+          "line": 340,
+          "column": 1
+        },
+        "end": {
+          "line": 340,
+          "column": 50
+        }
+      },
+      "7": {
+        "start": {
+          "line": 340,
+          "column": 29
+        },
+        "end": {
+          "line": 340,
+          "column": 40
+        }
+      },
+      "8": {
+        "start": {
+          "line": 343,
+          "column": 1
+        },
+        "end": {
+          "line": 343,
+          "column": 48
+        }
+      },
+      "9": {
+        "start": {
+          "line": 343,
+          "column": 27
+        },
+        "end": {
+          "line": 343,
+          "column": 38
+        }
+      },
+      "10": {
+        "start": {
+          "line": 346,
+          "column": 1
+        },
+        "end": {
+          "line": 346,
+          "column": 48
+        }
+      },
+      "11": {
+        "start": {
+          "line": 346,
+          "column": 27
+        },
+        "end": {
+          "line": 346,
+          "column": 38
+        }
+      },
+      "12": {
+        "start": {
+          "line": 349,
+          "column": 1
+        },
+        "end": {
+          "line": 349,
+          "column": 39
+        }
+      },
+      "13": {
+        "start": {
+          "line": 352,
+          "column": 1
+        },
+        "end": {
+          "line": 352,
+          "column": 92
+        }
+      },
+      "14": {
+        "start": {
+          "line": 352,
+          "column": 30
+        },
+        "end": {
+          "line": 352,
+          "column": 82
+        }
+      },
+      "15": {
+        "start": {
+          "line": 355,
+          "column": 1
+        },
+        "end": {
+          "line": 355,
+          "column": 71
+        }
+      },
+      "16": {
+        "start": {
+          "line": 358,
+          "column": 1
+        },
+        "end": {
+          "line": 362,
+          "column": 3
+        }
+      },
+      "17": {
+        "start": {
+          "line": 365,
+          "column": 18
+        },
+        "end": {
+          "line": 365,
+          "column": 53
+        }
+      },
+      "18": {
+        "start": {
+          "line": 366,
+          "column": 1
+        },
+        "end": {
+          "line": 375,
+          "column": 3
+        }
+      },
+      "19": {
+        "start": {
+          "line": 378,
+          "column": 24
+        },
+        "end": {
+          "line": 378,
+          "column": 68
+        }
+      },
+      "20": {
+        "start": {
+          "line": 378,
+          "column": 45
+        },
+        "end": {
+          "line": 378,
+          "column": 67
+        }
+      },
+      "21": {
+        "start": {
+          "line": 379,
+          "column": 1
+        },
+        "end": {
+          "line": 383,
+          "column": 3
+        }
+      },
+      "22": {
+        "start": {
+          "line": 382,
+          "column": 50
+        },
+        "end": {
+          "line": 382,
+          "column": 87
+        }
+      },
+      "23": {
+        "start": {
+          "line": 386,
+          "column": 1
+        },
+        "end": {
+          "line": 389,
+          "column": 3
+        }
+      },
+      "24": {
+        "start": {
+          "line": 388,
+          "column": 31
+        },
+        "end": {
+          "line": 388,
+          "column": 53
+        }
+      },
+      "25": {
+        "start": {
+          "line": 392,
+          "column": 1
+        },
+        "end": {
+          "line": 409,
+          "column": 3
+        }
+      },
+      "26": {
+        "start": {
+          "line": 399,
+          "column": 17
+        },
+        "end": {
+          "line": 399,
+          "column": 34
+        }
+      },
+      "27": {
+        "start": {
+          "line": 400,
+          "column": 17
+        },
+        "end": {
+          "line": 400,
+          "column": 40
+        }
+      },
+      "28": {
+        "start": {
+          "line": 401,
+          "column": 3
+        },
+        "end": {
+          "line": 407,
+          "column": 5
+        }
+      },
+      "29": {
+        "start": {
+          "line": 412,
+          "column": 1
+        },
+        "end": {
+          "line": 412,
+          "column": 22
+        }
+      },
+      "30": {
+        "start": {
+          "line": 415,
+          "column": 1
+        },
+        "end": {
+          "line": 415,
+          "column": 23
+        }
+      },
+      "31": {
+        "start": {
+          "line": 418,
+          "column": 1
+        },
+        "end": {
+          "line": 418,
+          "column": 35
+        }
+      },
+      "32": {
+        "start": {
+          "line": 421,
+          "column": 1
+        },
+        "end": {
+          "line": 421,
+          "column": 35
+        }
+      },
+      "33": {
+        "start": {
+          "line": 424,
+          "column": 15
+        },
+        "end": {
+          "line": 424,
+          "column": 27
+        }
+      },
+      "34": {
+        "start": {
+          "line": 425,
+          "column": 1
+        },
+        "end": {
+          "line": 425,
+          "column": 45
+        }
+      },
+      "35": {
+        "start": {
+          "line": 428,
+          "column": 1
+        },
+        "end": {
+          "line": 428,
+          "column": 28
+        }
+      },
+      "36": {
+        "start": {
+          "line": 431,
+          "column": 1
+        },
+        "end": {
+          "line": 431,
+          "column": 37
+        }
+      },
+      "37": {
+        "start": {
+          "line": 431,
+          "column": 25
+        },
+        "end": {
+          "line": 431,
+          "column": 37
+        }
+      },
+      "38": {
+        "start": {
+          "line": 432,
+          "column": 1
+        },
+        "end": {
+          "line": 432,
+          "column": 65
+        }
+      },
+      "39": {
+        "start": {
+          "line": 432,
+          "column": 29
+        },
+        "end": {
+          "line": 432,
+          "column": 50
+        }
+      },
+      "40": {
+        "start": {
+          "line": 435,
+          "column": 15
+        },
+        "end": {
+          "line": 435,
+          "column": 27
+        }
+      },
+      "41": {
+        "start": {
+          "line": 436,
+          "column": 1
+        },
+        "end": {
+          "line": 436,
+          "column": 38
+        }
+      },
+      "42": {
+        "start": {
+          "line": 439,
+          "column": 1
+        },
+        "end": {
+          "line": 439,
+          "column": 41
+        }
+      },
+      "43": {
+        "start": {
+          "line": 442,
+          "column": 18
+        },
+        "end": {
+          "line": 442,
+          "column": 52
+        }
+      },
+      "44": {
+        "start": {
+          "line": 442,
+          "column": 40
+        },
+        "end": {
+          "line": 442,
+          "column": 51
+        }
+      },
+      "45": {
+        "start": {
+          "line": 443,
+          "column": 1
+        },
+        "end": {
+          "line": 443,
+          "column": 54
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "getUsuario",
+        "decl": {
+          "start": {
+            "line": 339,
+            "column": 9
+          },
+          "end": {
+            "line": 339,
+            "column": 19
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 339,
+            "column": 24
+          },
+          "end": {
+            "line": 341,
+            "column": 1
+          }
+        },
+        "line": 339
+      },
+      "1": {
+        "name": "(anonymous_1)",
+        "decl": {
+          "start": {
+            "line": 340,
+            "column": 22
+          },
+          "end": {
+            "line": 340,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 340,
+            "column": 29
+          },
+          "end": {
+            "line": 340,
+            "column": 40
+          }
+        },
+        "line": 340
+      },
+      "2": {
+        "name": "getLibro",
+        "decl": {
+          "start": {
+            "line": 342,
+            "column": 9
+          },
+          "end": {
+            "line": 342,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 342,
+            "column": 22
+          },
+          "end": {
+            "line": 344,
+            "column": 1
+          }
+        },
+        "line": 342
+      },
+      "3": {
+        "name": "(anonymous_3)",
+        "decl": {
+          "start": {
+            "line": 343,
+            "column": 20
+          },
+          "end": {
+            "line": 343,
+            "column": 21
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 343,
+            "column": 27
+          },
+          "end": {
+            "line": 343,
+            "column": 38
+          }
+        },
+        "line": 343
+      },
+      "4": {
+        "name": "getCopia",
+        "decl": {
+          "start": {
+            "line": 345,
+            "column": 9
+          },
+          "end": {
+            "line": 345,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 345,
+            "column": 22
+          },
+          "end": {
+            "line": 347,
+            "column": 1
+          }
+        },
+        "line": 345
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 346,
+            "column": 20
+          },
+          "end": {
+            "line": 346,
+            "column": 21
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 346,
+            "column": 27
+          },
+          "end": {
+            "line": 346,
+            "column": 38
+          }
+        },
+        "line": 346
+      },
+      "6": {
+        "name": "isPrestamoAbierto",
+        "decl": {
+          "start": {
+            "line": 348,
+            "column": 9
+          },
+          "end": {
+            "line": 348,
+            "column": 26
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 348,
+            "column": 37
+          },
+          "end": {
+            "line": 350,
+            "column": 1
+          }
+        },
+        "line": 348
+      },
+      "7": {
+        "name": "getPrestamoAbiertoDeCopia",
+        "decl": {
+          "start": {
+            "line": 351,
+            "column": 9
+          },
+          "end": {
+            "line": 351,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 351,
+            "column": 44
+          },
+          "end": {
+            "line": 353,
+            "column": 1
+          }
+        },
+        "line": 351
+      },
+      "8": {
+        "name": "(anonymous_8)",
+        "decl": {
+          "start": {
+            "line": 352,
+            "column": 23
+          },
+          "end": {
+            "line": 352,
+            "column": 24
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 352,
+            "column": 30
+          },
+          "end": {
+            "line": 352,
+            "column": 82
+          }
+        },
+        "line": 352
+      },
+      "9": {
+        "name": "getEstadoCopia",
+        "decl": {
+          "start": {
+            "line": 354,
+            "column": 9
+          },
+          "end": {
+            "line": 354,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 354,
+            "column": 33
+          },
+          "end": {
+            "line": 356,
+            "column": 1
+          }
+        },
+        "line": 354
+      },
+      "10": {
+        "name": "toCopia",
+        "decl": {
+          "start": {
+            "line": 357,
+            "column": 9
+          },
+          "end": {
+            "line": 357,
+            "column": 16
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 357,
+            "column": 24
+          },
+          "end": {
+            "line": 363,
+            "column": 1
+          }
+        },
+        "line": 357
+      },
+      "11": {
+        "name": "toCopiaConPrestamo",
+        "decl": {
+          "start": {
+            "line": 364,
+            "column": 9
+          },
+          "end": {
+            "line": 364,
+            "column": 27
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 364,
+            "column": 35
+          },
+          "end": {
+            "line": 376,
+            "column": 1
+          }
+        },
+        "line": 364
+      },
+      "12": {
+        "name": "toLibroSummary",
+        "decl": {
+          "start": {
+            "line": 377,
+            "column": 9
+          },
+          "end": {
+            "line": 377,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 377,
+            "column": 31
+          },
+          "end": {
+            "line": 384,
+            "column": 1
+          }
+        },
+        "line": 377
+      },
+      "13": {
+        "name": "(anonymous_13)",
+        "decl": {
+          "start": {
+            "line": 378,
+            "column": 38
+          },
+          "end": {
+            "line": 378,
+            "column": 39
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 378,
+            "column": 45
+          },
+          "end": {
+            "line": 378,
+            "column": 67
+          }
+        },
+        "line": 378
+      },
+      "14": {
+        "name": "(anonymous_14)",
+        "decl": {
+          "start": {
+            "line": 382,
+            "column": 43
+          },
+          "end": {
+            "line": 382,
+            "column": 44
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 382,
+            "column": 50
+          },
+          "end": {
+            "line": 382,
+            "column": 87
+          }
+        },
+        "line": 382
+      },
+      "15": {
+        "name": "toLibroDetalle",
+        "decl": {
+          "start": {
+            "line": 385,
+            "column": 9
+          },
+          "end": {
+            "line": 385,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 385,
+            "column": 31
+          },
+          "end": {
+            "line": 390,
+            "column": 1
+          }
+        },
+        "line": 385
+      },
+      "16": {
+        "name": "(anonymous_16)",
+        "decl": {
+          "start": {
+            "line": 388,
+            "column": 24
+          },
+          "end": {
+            "line": 388,
+            "column": 25
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 388,
+            "column": 31
+          },
+          "end": {
+            "line": 388,
+            "column": 53
+          }
+        },
+        "line": 388
+      },
+      "17": {
+        "name": "toPrestamoDetalle",
+        "decl": {
+          "start": {
+            "line": 391,
+            "column": 9
+          },
+          "end": {
+            "line": 391,
+            "column": 26
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 391,
+            "column": 37
+          },
+          "end": {
+            "line": 410,
+            "column": 1
+          }
+        },
+        "line": 391
+      },
+      "18": {
+        "name": "(anonymous_18)",
+        "decl": {
+          "start": {
+            "line": 398,
+            "column": 32
+          },
+          "end": {
+            "line": 398,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 398,
+            "column": 45
+          },
+          "end": {
+            "line": 408,
+            "column": 3
+          }
+        },
+        "line": 398
+      },
+      "19": {
+        "name": "listUsuarios",
+        "decl": {
+          "start": {
+            "line": 411,
+            "column": 16
+          },
+          "end": {
+            "line": 411,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 411,
+            "column": 31
+          },
+          "end": {
+            "line": 413,
+            "column": 1
+          }
+        },
+        "line": 411
+      },
+      "20": {
+        "name": "getUsuarioById",
+        "decl": {
+          "start": {
+            "line": 414,
+            "column": 16
+          },
+          "end": {
+            "line": 414,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 414,
+            "column": 35
+          },
+          "end": {
+            "line": 416,
+            "column": 1
+          }
+        },
+        "line": 414
+      },
+      "21": {
+        "name": "listLibros",
+        "decl": {
+          "start": {
+            "line": 417,
+            "column": 16
+          },
+          "end": {
+            "line": 417,
+            "column": 26
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 417,
+            "column": 29
+          },
+          "end": {
+            "line": 419,
+            "column": 1
+          }
+        },
+        "line": 417
+      },
+      "22": {
+        "name": "listLibrosDetalle",
+        "decl": {
+          "start": {
+            "line": 420,
+            "column": 16
+          },
+          "end": {
+            "line": 420,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 420,
+            "column": 36
+          },
+          "end": {
+            "line": 422,
+            "column": 1
+          }
+        },
+        "line": 420
+      },
+      "23": {
+        "name": "getLibroById",
+        "decl": {
+          "start": {
+            "line": 423,
+            "column": 16
+          },
+          "end": {
+            "line": 423,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 423,
+            "column": 33
+          },
+          "end": {
+            "line": 426,
+            "column": 1
+          }
+        },
+        "line": 423
+      },
+      "24": {
+        "name": "listCopias",
+        "decl": {
+          "start": {
+            "line": 427,
+            "column": 16
+          },
+          "end": {
+            "line": 427,
+            "column": 26
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 427,
+            "column": 29
+          },
+          "end": {
+            "line": 429,
+            "column": 1
+          }
+        },
+        "line": 427
+      },
+      "25": {
+        "name": "listCopiasByLibroId",
+        "decl": {
+          "start": {
+            "line": 430,
+            "column": 16
+          },
+          "end": {
+            "line": 430,
+            "column": 35
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 430,
+            "column": 45
+          },
+          "end": {
+            "line": 433,
+            "column": 1
+          }
+        },
+        "line": 430
+      },
+      "26": {
+        "name": "(anonymous_26)",
+        "decl": {
+          "start": {
+            "line": 432,
+            "column": 22
+          },
+          "end": {
+            "line": 432,
+            "column": 23
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 432,
+            "column": 29
+          },
+          "end": {
+            "line": 432,
+            "column": 50
+          }
+        },
+        "line": 432
+      },
+      "27": {
+        "name": "getCopiaById",
+        "decl": {
+          "start": {
+            "line": 434,
+            "column": 16
+          },
+          "end": {
+            "line": 434,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 434,
+            "column": 33
+          },
+          "end": {
+            "line": 437,
+            "column": 1
+          }
+        },
+        "line": 434
+      },
+      "28": {
+        "name": "listPrestamos",
+        "decl": {
+          "start": {
+            "line": 438,
+            "column": 16
+          },
+          "end": {
+            "line": 438,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 438,
+            "column": 32
+          },
+          "end": {
+            "line": 440,
+            "column": 1
+          }
+        },
+        "line": 438
+      },
+      "29": {
+        "name": "getPrestamoById",
+        "decl": {
+          "start": {
+            "line": 441,
+            "column": 16
+          },
+          "end": {
+            "line": 441,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 441,
+            "column": 36
+          },
+          "end": {
+            "line": 444,
+            "column": 1
+          }
+        },
+        "line": 441
+      },
+      "30": {
+        "name": "(anonymous_30)",
+        "decl": {
+          "start": {
+            "line": 442,
+            "column": 33
+          },
+          "end": {
+            "line": 442,
+            "column": 34
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 442,
+            "column": 40
+          },
+          "end": {
+            "line": 442,
+            "column": 51
+          }
+        },
+        "line": 442
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 340,
+            "column": 8
+          },
+          "end": {
+            "line": 340,
+            "column": 49
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 340,
+              "column": 8
+            },
+            "end": {
+              "line": 340,
+              "column": 41
+            }
+          },
+          {
+            "start": {
+              "line": 340,
+              "column": 45
+            },
+            "end": {
+              "line": 340,
+              "column": 49
+            }
+          }
+        ],
+        "line": 340
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 343,
+            "column": 8
+          },
+          "end": {
+            "line": 343,
+            "column": 47
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 343,
+              "column": 8
+            },
+            "end": {
+              "line": 343,
+              "column": 39
+            }
+          },
+          {
+            "start": {
+              "line": 343,
+              "column": 43
+            },
+            "end": {
+              "line": 343,
+              "column": 47
+            }
+          }
+        ],
+        "line": 343
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 346,
+            "column": 8
+          },
+          "end": {
+            "line": 346,
+            "column": 47
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 346,
+              "column": 8
+            },
+            "end": {
+              "line": 346,
+              "column": 39
+            }
+          },
+          {
+            "start": {
+              "line": 346,
+              "column": 43
+            },
+            "end": {
+              "line": 346,
+              "column": 47
+            }
+          }
+        ],
+        "line": 346
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 352,
+            "column": 8
+          },
+          "end": {
+            "line": 352,
+            "column": 91
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 352,
+              "column": 8
+            },
+            "end": {
+              "line": 352,
+              "column": 83
+            }
+          },
+          {
+            "start": {
+              "line": 352,
+              "column": 87
+            },
+            "end": {
+              "line": 352,
+              "column": 91
+            }
+          }
+        ],
+        "line": 352
+      },
+      "4": {
+        "loc": {
+          "start": {
+            "line": 352,
+            "column": 30
+          },
+          "end": {
+            "line": 352,
+            "column": 82
+          }
+        },
+        "type": "binary-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 352,
+              "column": 30
+            },
+            "end": {
+              "line": 352,
+              "column": 50
+            }
+          },
+          {
+            "start": {
+              "line": 352,
+              "column": 54
+            },
+            "end": {
+              "line": 352,
+              "column": 82
+            }
+          }
+        ],
+        "line": 352
+      },
+      "5": {
+        "loc": {
+          "start": {
+            "line": 355,
+            "column": 8
+          },
+          "end": {
+            "line": 355,
+            "column": 70
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 355,
+              "column": 45
+            },
+            "end": {
+              "line": 355,
+              "column": 55
+            }
+          },
+          {
+            "start": {
+              "line": 355,
+              "column": 58
+            },
+            "end": {
+              "line": 355,
+              "column": 70
+            }
+          }
+        ],
+        "line": 355
+      },
+      "6": {
+        "loc": {
+          "start": {
+            "line": 368,
+            "column": 12
+          },
+          "end": {
+            "line": 374,
+            "column": 10
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 368,
+              "column": 23
+            },
+            "end": {
+              "line": 374,
+              "column": 3
+            }
+          },
+          {
+            "start": {
+              "line": 374,
+              "column": 6
+            },
+            "end": {
+              "line": 374,
+              "column": 10
+            }
+          }
+        ],
+        "line": 368
+      },
+      "7": {
+        "loc": {
+          "start": {
+            "line": 425,
+            "column": 8
+          },
+          "end": {
+            "line": 425,
+            "column": 44
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 425,
+              "column": 16
+            },
+            "end": {
+              "line": 425,
+              "column": 37
+            }
+          },
+          {
+            "start": {
+              "line": 425,
+              "column": 40
+            },
+            "end": {
+              "line": 425,
+              "column": 44
+            }
+          }
+        ],
+        "line": 425
+      },
+      "8": {
+        "loc": {
+          "start": {
+            "line": 431,
+            "column": 1
+          },
+          "end": {
+            "line": 431,
+            "column": 37
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 431,
+              "column": 1
+            },
+            "end": {
+              "line": 431,
+              "column": 37
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 431
+      },
+      "9": {
+        "loc": {
+          "start": {
+            "line": 436,
+            "column": 8
+          },
+          "end": {
+            "line": 436,
+            "column": 37
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 436,
+              "column": 16
+            },
+            "end": {
+              "line": 436,
+              "column": 30
+            }
+          },
+          {
+            "start": {
+              "line": 436,
+              "column": 33
+            },
+            "end": {
+              "line": 436,
+              "column": 37
+            }
+          }
+        ],
+        "line": 436
+      },
+      "10": {
+        "loc": {
+          "start": {
+            "line": 443,
+            "column": 8
+          },
+          "end": {
+            "line": 443,
+            "column": 53
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 443,
+              "column": 19
+            },
+            "end": {
+              "line": 443,
+              "column": 46
+            }
+          },
+          {
+            "start": {
+              "line": 443,
+              "column": 49
+            },
+            "end": {
+              "line": 443,
+              "column": 53
+            }
+          }
+        ],
+        "line": 443
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 10,
+      "2": 10,
+      "3": 10,
+      "4": 10,
+      "5": 10,
+      "6": 4,
+      "7": 7,
+      "8": 5,
+      "9": 33,
+      "10": 0,
+      "11": 0,
+      "12": 1117,
+      "13": 253,
+      "14": 1117,
+      "15": 246,
+      "16": 7,
+      "17": 7,
+      "18": 7,
+      "19": 164,
+      "20": 4756,
+      "21": 164,
+      "22": 239,
+      "23": 4,
+      "24": 116,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "31": 8,
+      "32": 0,
+      "33": 5,
+      "34": 5,
+      "35": 0,
+      "36": 0,
+      "37": 0,
+      "38": 0,
+      "39": 0,
+      "40": 0,
+      "41": 0,
+      "42": 0,
+      "43": 0,
+      "44": 0,
+      "45": 0
+    },
+    "f": {
+      "0": 4,
+      "1": 7,
+      "2": 5,
+      "3": 33,
+      "4": 0,
+      "5": 0,
+      "6": 1117,
+      "7": 253,
+      "8": 1117,
+      "9": 246,
+      "10": 7,
+      "11": 7,
+      "12": 164,
+      "13": 4756,
+      "14": 239,
+      "15": 4,
+      "16": 116,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 8,
+      "22": 0,
+      "23": 5,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0
+    },
+    "b": {
+      "0": [
+        4,
+        0
+      ],
+      "1": [
+        5,
+        1
+      ],
+      "2": [
+        0,
+        0
+      ],
+      "3": [
+        253,
+        169
+      ],
+      "4": [
+        1117,
+        897
+      ],
+      "5": [
+        80,
+        166
+      ],
+      "6": [
+        4,
+        3
+      ],
+      "7": [
+        4,
+        1
+      ],
+      "8": [
+        0,
+        0
+      ],
+      "9": [
+        0,
+        0
+      ],
+      "10": [
+        0,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/data.js"
+      ],
+      "mappings": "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"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "e65a19bbe0d84188af062fea12c57a0d450a404e"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/handlers.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/handlers.js",
+    "statementMap": {
+      "0": {
+        "start": {
+          "line": 5,
+          "column": 1
+        },
+        "end": {
+          "line": 5,
+          "column": 37
+        }
+      },
+      "1": {
+        "start": {
+          "line": 7,
+          "column": 19
+        },
+        "end": {
+          "line": 7,
+          "column": 37
+        }
+      },
+      "2": {
+        "start": {
+          "line": 9,
+          "column": 1
+        },
+        "end": {
+          "line": 9,
+          "column": 39
+        }
+      },
+      "3": {
+        "start": {
+          "line": 9,
+          "column": 14
+        },
+        "end": {
+          "line": 9,
+          "column": 39
+        }
+      },
+      "4": {
+        "start": {
+          "line": 10,
+          "column": 1
+        },
+        "end": {
+          "line": 10,
+          "column": 58
+        }
+      },
+      "5": {
+        "start": {
+          "line": 10,
+          "column": 33
+        },
+        "end": {
+          "line": 10,
+          "column": 56
+        }
+      },
+      "6": {
+        "start": {
+          "line": 13,
+          "column": 1
+        },
+        "end": {
+          "line": 13,
+          "column": 56
+        }
+      },
+      "7": {
+        "start": {
+          "line": 19,
+          "column": 24
+        },
+        "end": {
+          "line": 89,
+          "column": 1
+        }
+      },
+      "8": {
+        "start": {
+          "line": 21,
+          "column": 2
+        },
+        "end": {
+          "line": 21,
+          "column": 16
+        }
+      },
+      "9": {
+        "start": {
+          "line": 22,
+          "column": 2
+        },
+        "end": {
+          "line": 22,
+          "column": 49
+        }
+      },
+      "10": {
+        "start": {
+          "line": 25,
+          "column": 2
+        },
+        "end": {
+          "line": 25,
+          "column": 16
+        }
+      },
+      "11": {
+        "start": {
+          "line": 26,
+          "column": 18
+        },
+        "end": {
+          "line": 26,
+          "column": 49
+        }
+      },
+      "12": {
+        "start": {
+          "line": 27,
+          "column": 2
+        },
+        "end": {
+          "line": 27,
+          "column": 82
+        }
+      },
+      "13": {
+        "start": {
+          "line": 30,
+          "column": 2
+        },
+        "end": {
+          "line": 30,
+          "column": 16
+        }
+      },
+      "14": {
+        "start": {
+          "line": 31,
+          "column": 2
+        },
+        "end": {
+          "line": 31,
+          "column": 47
+        }
+      },
+      "15": {
+        "start": {
+          "line": 34,
+          "column": 2
+        },
+        "end": {
+          "line": 34,
+          "column": 16
+        }
+      },
+      "16": {
+        "start": {
+          "line": 35,
+          "column": 16
+        },
+        "end": {
+          "line": 35,
+          "column": 45
+        }
+      },
+      "17": {
+        "start": {
+          "line": 36,
+          "column": 2
+        },
+        "end": {
+          "line": 36,
+          "column": 76
+        }
+      },
+      "18": {
+        "start": {
+          "line": 39,
+          "column": 2
+        },
+        "end": {
+          "line": 39,
+          "column": 16
+        }
+      },
+      "19": {
+        "start": {
+          "line": 40,
+          "column": 17
+        },
+        "end": {
+          "line": 40,
+          "column": 53
+        }
+      },
+      "20": {
+        "start": {
+          "line": 41,
+          "column": 2
+        },
+        "end": {
+          "line": 41,
+          "column": 78
+        }
+      },
+      "21": {
+        "start": {
+          "line": 44,
+          "column": 2
+        },
+        "end": {
+          "line": 44,
+          "column": 16
+        }
+      },
+      "22": {
+        "start": {
+          "line": 45,
+          "column": 16
+        },
+        "end": {
+          "line": 45,
+          "column": 45
+        }
+      },
+      "23": {
+        "start": {
+          "line": 46,
+          "column": 2
+        },
+        "end": {
+          "line": 46,
+          "column": 76
+        }
+      },
+      "24": {
+        "start": {
+          "line": 49,
+          "column": 2
+        },
+        "end": {
+          "line": 49,
+          "column": 16
+        }
+      },
+      "25": {
+        "start": {
+          "line": 50,
+          "column": 2
+        },
+        "end": {
+          "line": 50,
+          "column": 50
+        }
+      },
+      "26": {
+        "start": {
+          "line": 53,
+          "column": 2
+        },
+        "end": {
+          "line": 53,
+          "column": 16
+        }
+      },
+      "27": {
+        "start": {
+          "line": 54,
+          "column": 19
+        },
+        "end": {
+          "line": 54,
+          "column": 51
+        }
+      },
+      "28": {
+        "start": {
+          "line": 55,
+          "column": 2
+        },
+        "end": {
+          "line": 55,
+          "column": 85
+        }
+      },
+      "29": {
+        "start": {
+          "line": 58,
+          "column": 2
+        },
+        "end": {
+          "line": 58,
+          "column": 16
+        }
+      },
+      "30": {
+        "start": {
+          "line": 59,
+          "column": 2
+        },
+        "end": {
+          "line": 59,
+          "column": 73
+        }
+      },
+      "31": {
+        "start": {
+          "line": 62,
+          "column": 2
+        },
+        "end": {
+          "line": 62,
+          "column": 16
+        }
+      },
+      "32": {
+        "start": {
+          "line": 63,
+          "column": 2
+        },
+        "end": {
+          "line": 63,
+          "column": 87
+        }
+      },
+      "33": {
+        "start": {
+          "line": 66,
+          "column": 2
+        },
+        "end": {
+          "line": 66,
+          "column": 16
+        }
+      },
+      "34": {
+        "start": {
+          "line": 67,
+          "column": 2
+        },
+        "end": {
+          "line": 67,
+          "column": 76
+        }
+      },
+      "35": {
+        "start": {
+          "line": 70,
+          "column": 2
+        },
+        "end": {
+          "line": 70,
+          "column": 16
+        }
+      },
+      "36": {
+        "start": {
+          "line": 71,
+          "column": 2
+        },
+        "end": {
+          "line": 71,
+          "column": 83
+        }
+      },
+      "37": {
+        "start": {
+          "line": 74,
+          "column": 2
+        },
+        "end": {
+          "line": 74,
+          "column": 16
+        }
+      },
+      "38": {
+        "start": {
+          "line": 75,
+          "column": 2
+        },
+        "end": {
+          "line": 75,
+          "column": 69
+        }
+      },
+      "39": {
+        "start": {
+          "line": 78,
+          "column": 2
+        },
+        "end": {
+          "line": 78,
+          "column": 16
+        }
+      },
+      "40": {
+        "start": {
+          "line": 79,
+          "column": 2
+        },
+        "end": {
+          "line": 79,
+          "column": 83
+        }
+      },
+      "41": {
+        "start": {
+          "line": 82,
+          "column": 2
+        },
+        "end": {
+          "line": 82,
+          "column": 16
+        }
+      },
+      "42": {
+        "start": {
+          "line": 83,
+          "column": 2
+        },
+        "end": {
+          "line": 83,
+          "column": 75
+        }
+      },
+      "43": {
+        "start": {
+          "line": 86,
+          "column": 2
+        },
+        "end": {
+          "line": 86,
+          "column": 16
+        }
+      },
+      "44": {
+        "start": {
+          "line": 87,
+          "column": 2
+        },
+        "end": {
+          "line": 87,
+          "column": 89
+        }
+      }
+    },
+    "fnMap": {
+      "0": {
+        "name": "resolveLatencyMs",
+        "decl": {
+          "start": {
+            "line": 4,
+            "column": 16
+          },
+          "end": {
+            "line": 4,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 78
+          },
+          "end": {
+            "line": 6,
+            "column": 1
+          }
+        },
+        "line": 4
+      },
+      "1": {
+        "name": "delay",
+        "decl": {
+          "start": {
+            "line": 8,
+            "column": 16
+          },
+          "end": {
+            "line": 8,
+            "column": 21
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 39
+          },
+          "end": {
+            "line": 11,
+            "column": 1
+          }
+        },
+        "line": 8
+      },
+      "2": {
+        "name": "(anonymous_2)",
+        "decl": {
+          "start": {
+            "line": 10,
+            "column": 20
+          },
+          "end": {
+            "line": 10,
+            "column": 21
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 10,
+            "column": 33
+          },
+          "end": {
+            "line": 10,
+            "column": 56
+          }
+        },
+        "line": 10
+      },
+      "3": {
+        "name": "notFound",
+        "decl": {
+          "start": {
+            "line": 12,
+            "column": 9
+          },
+          "end": {
+            "line": 12,
+            "column": 17
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 12,
+            "column": 27
+          },
+          "end": {
+            "line": 14,
+            "column": 1
+          }
+        },
+        "line": 12
+      },
+      "4": {
+        "name": "(anonymous_4)",
+        "decl": {
+          "start": {
+            "line": 20,
+            "column": 27
+          },
+          "end": {
+            "line": 20,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 20,
+            "column": 39
+          },
+          "end": {
+            "line": 23,
+            "column": 2
+          }
+        },
+        "line": 20
+      },
+      "5": {
+        "name": "(anonymous_5)",
+        "decl": {
+          "start": {
+            "line": 24,
+            "column": 31
+          },
+          "end": {
+            "line": 24,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 24,
+            "column": 53
+          },
+          "end": {
+            "line": 28,
+            "column": 2
+          }
+        },
+        "line": 24
+      },
+      "6": {
+        "name": "(anonymous_6)",
+        "decl": {
+          "start": {
+            "line": 29,
+            "column": 25
+          },
+          "end": {
+            "line": 29,
+            "column": 26
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 29,
+            "column": 37
+          },
+          "end": {
+            "line": 32,
+            "column": 2
+          }
+        },
+        "line": 29
+      },
+      "7": {
+        "name": "(anonymous_7)",
+        "decl": {
+          "start": {
+            "line": 33,
+            "column": 29
+          },
+          "end": {
+            "line": 33,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 33,
+            "column": 51
+          },
+          "end": {
+            "line": 37,
+            "column": 2
+          }
+        },
+        "line": 33
+      },
+      "8": {
+        "name": "(anonymous_8)",
+        "decl": {
+          "start": {
+            "line": 38,
+            "column": 36
+          },
+          "end": {
+            "line": 38,
+            "column": 37
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 38,
+            "column": 58
+          },
+          "end": {
+            "line": 42,
+            "column": 2
+          }
+        },
+        "line": 38
+      },
+      "9": {
+        "name": "(anonymous_9)",
+        "decl": {
+          "start": {
+            "line": 43,
+            "column": 29
+          },
+          "end": {
+            "line": 43,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 43,
+            "column": 51
+          },
+          "end": {
+            "line": 47,
+            "column": 2
+          }
+        },
+        "line": 43
+      },
+      "10": {
+        "name": "(anonymous_10)",
+        "decl": {
+          "start": {
+            "line": 48,
+            "column": 28
+          },
+          "end": {
+            "line": 48,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 48,
+            "column": 40
+          },
+          "end": {
+            "line": 51,
+            "column": 2
+          }
+        },
+        "line": 48
+      },
+      "11": {
+        "name": "(anonymous_11)",
+        "decl": {
+          "start": {
+            "line": 52,
+            "column": 32
+          },
+          "end": {
+            "line": 52,
+            "column": 33
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 52,
+            "column": 54
+          },
+          "end": {
+            "line": 56,
+            "column": 2
+          }
+        },
+        "line": 52
+      },
+      "12": {
+        "name": "(anonymous_12)",
+        "decl": {
+          "start": {
+            "line": 57,
+            "column": 30
+          },
+          "end": {
+            "line": 57,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 57,
+            "column": 42
+          },
+          "end": {
+            "line": 60,
+            "column": 2
+          }
+        },
+        "line": 57
+      },
+      "13": {
+        "name": "(anonymous_13)",
+        "decl": {
+          "start": {
+            "line": 61,
+            "column": 29
+          },
+          "end": {
+            "line": 61,
+            "column": 30
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 61,
+            "column": 54
+          },
+          "end": {
+            "line": 64,
+            "column": 2
+          }
+        },
+        "line": 61
+      },
+      "14": {
+        "name": "(anonymous_14)",
+        "decl": {
+          "start": {
+            "line": 65,
+            "column": 28
+          },
+          "end": {
+            "line": 65,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 65,
+            "column": 40
+          },
+          "end": {
+            "line": 68,
+            "column": 2
+          }
+        },
+        "line": 65
+      },
+      "15": {
+        "name": "(anonymous_15)",
+        "decl": {
+          "start": {
+            "line": 69,
+            "column": 27
+          },
+          "end": {
+            "line": 69,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 69,
+            "column": 52
+          },
+          "end": {
+            "line": 72,
+            "column": 2
+          }
+        },
+        "line": 69
+      },
+      "16": {
+        "name": "(anonymous_16)",
+        "decl": {
+          "start": {
+            "line": 73,
+            "column": 28
+          },
+          "end": {
+            "line": 73,
+            "column": 29
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 73,
+            "column": 40
+          },
+          "end": {
+            "line": 76,
+            "column": 2
+          }
+        },
+        "line": 73
+      },
+      "17": {
+        "name": "(anonymous_17)",
+        "decl": {
+          "start": {
+            "line": 77,
+            "column": 27
+          },
+          "end": {
+            "line": 77,
+            "column": 28
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 77,
+            "column": 52
+          },
+          "end": {
+            "line": 80,
+            "column": 2
+          }
+        },
+        "line": 77
+      },
+      "18": {
+        "name": "(anonymous_18)",
+        "decl": {
+          "start": {
+            "line": 81,
+            "column": 31
+          },
+          "end": {
+            "line": 81,
+            "column": 32
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 81,
+            "column": 43
+          },
+          "end": {
+            "line": 84,
+            "column": 2
+          }
+        },
+        "line": 81
+      },
+      "19": {
+        "name": "(anonymous_19)",
+        "decl": {
+          "start": {
+            "line": 85,
+            "column": 30
+          },
+          "end": {
+            "line": 85,
+            "column": 31
+          }
+        },
+        "loc": {
+          "start": {
+            "line": 85,
+            "column": 55
+          },
+          "end": {
+            "line": 88,
+            "column": 2
+          }
+        },
+        "line": 85
+      }
+    },
+    "branchMap": {
+      "0": {
+        "loc": {
+          "start": {
+            "line": 4,
+            "column": 33
+          },
+          "end": {
+            "line": 4,
+            "column": 76
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 4,
+              "column": 43
+            },
+            "end": {
+              "line": 4,
+              "column": 76
+            }
+          }
+        ],
+        "line": 4
+      },
+      "1": {
+        "loc": {
+          "start": {
+            "line": 5,
+            "column": 8
+          },
+          "end": {
+            "line": 5,
+            "column": 36
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 5,
+              "column": 29
+            },
+            "end": {
+              "line": 5,
+              "column": 30
+            }
+          },
+          {
+            "start": {
+              "line": 5,
+              "column": 33
+            },
+            "end": {
+              "line": 5,
+              "column": 36
+            }
+          }
+        ],
+        "line": 5
+      },
+      "2": {
+        "loc": {
+          "start": {
+            "line": 8,
+            "column": 22
+          },
+          "end": {
+            "line": 8,
+            "column": 37
+          }
+        },
+        "type": "default-arg",
+        "locations": [
+          {
+            "start": {
+              "line": 8,
+              "column": 27
+            },
+            "end": {
+              "line": 8,
+              "column": 37
+            }
+          }
+        ],
+        "line": 8
+      },
+      "3": {
+        "loc": {
+          "start": {
+            "line": 9,
+            "column": 1
+          },
+          "end": {
+            "line": 9,
+            "column": 39
+          }
+        },
+        "type": "if",
+        "locations": [
+          {
+            "start": {
+              "line": 9,
+              "column": 1
+            },
+            "end": {
+              "line": 9,
+              "column": 39
+            }
+          },
+          {
+            "start": {},
+            "end": {}
+          }
+        ],
+        "line": 9
+      },
+      "4": {
+        "loc": {
+          "start": {
+            "line": 27,
+            "column": 9
+          },
+          "end": {
+            "line": 27,
+            "column": 81
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 27,
+              "column": 19
+            },
+            "end": {
+              "line": 27,
+              "column": 45
+            }
+          },
+          {
+            "start": {
+              "line": 27,
+              "column": 48
+            },
+            "end": {
+              "line": 27,
+              "column": 81
+            }
+          }
+        ],
+        "line": 27
+      },
+      "5": {
+        "loc": {
+          "start": {
+            "line": 36,
+            "column": 9
+          },
+          "end": {
+            "line": 36,
+            "column": 75
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 36,
+              "column": 17
+            },
+            "end": {
+              "line": 36,
+              "column": 41
+            }
+          },
+          {
+            "start": {
+              "line": 36,
+              "column": 44
+            },
+            "end": {
+              "line": 36,
+              "column": 75
+            }
+          }
+        ],
+        "line": 36
+      },
+      "6": {
+        "loc": {
+          "start": {
+            "line": 41,
+            "column": 9
+          },
+          "end": {
+            "line": 41,
+            "column": 77
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 41,
+              "column": 18
+            },
+            "end": {
+              "line": 41,
+              "column": 43
+            }
+          },
+          {
+            "start": {
+              "line": 41,
+              "column": 46
+            },
+            "end": {
+              "line": 41,
+              "column": 77
+            }
+          }
+        ],
+        "line": 41
+      },
+      "7": {
+        "loc": {
+          "start": {
+            "line": 46,
+            "column": 9
+          },
+          "end": {
+            "line": 46,
+            "column": 75
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 46,
+              "column": 17
+            },
+            "end": {
+              "line": 46,
+              "column": 41
+            }
+          },
+          {
+            "start": {
+              "line": 46,
+              "column": 44
+            },
+            "end": {
+              "line": 46,
+              "column": 75
+            }
+          }
+        ],
+        "line": 46
+      },
+      "8": {
+        "loc": {
+          "start": {
+            "line": 55,
+            "column": 9
+          },
+          "end": {
+            "line": 55,
+            "column": 84
+          }
+        },
+        "type": "cond-expr",
+        "locations": [
+          {
+            "start": {
+              "line": 55,
+              "column": 20
+            },
+            "end": {
+              "line": 55,
+              "column": 47
+            }
+          },
+          {
+            "start": {
+              "line": 55,
+              "column": 50
+            },
+            "end": {
+              "line": 55,
+              "column": 84
+            }
+          }
+        ],
+        "line": 55
+      }
+    },
+    "s": {
+      "0": 10,
+      "1": 10,
+      "2": 13,
+      "3": 13,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 10,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 8,
+      "14": 8,
+      "15": 0,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "24": 0,
+      "25": 0,
+      "26": 0,
+      "27": 0,
+      "28": 0,
+      "29": 0,
+      "30": 0,
+      "31": 0,
+      "32": 0,
+      "33": 0,
+      "34": 0,
+      "35": 5,
+      "36": 5,
+      "37": 0,
+      "38": 0,
+      "39": 0,
+      "40": 0,
+      "41": 0,
+      "42": 0,
+      "43": 0,
+      "44": 0
+    },
+    "f": {
+      "0": 10,
+      "1": 13,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 8,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0,
+      "13": 0,
+      "14": 0,
+      "15": 5,
+      "16": 0,
+      "17": 0,
+      "18": 0,
+      "19": 0
+    },
+    "b": {
+      "0": [
+        10
+      ],
+      "1": [
+        10,
+        0
+      ],
+      "2": [
+        13
+      ],
+      "3": [
+        13,
+        0
+      ],
+      "4": [
+        0,
+        0
+      ],
+      "5": [
+        0,
+        0
+      ],
+      "6": [
+        0,
+        0
+      ],
+      "7": [
+        0,
+        0
+      ],
+      "8": [
+        0,
+        0
+      ]
+    },
+    "inputSourceMap": {
+      "version": 3,
+      "names": [],
+      "sources": [
+        "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/mocks/handlers.js"
+      ],
+      "mappings": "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"
+    },
+    "_coverageSchema": "1a1c01bbd47fc00a2c39e90264f33305004495a9",
+    "hash": "adff34cf21b05f4e65d2bfcb5f0b3d91a219105b"
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/prestamos.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/prestamos.js",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  },
+  "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/usuarios.js": {
+    "path": "C:/Users/Vale/Documents/bimestre_7/frontend_II/biblioteca/biblioteca-dsr-fe-ii/src/api/usuarios.js",
+    "statementMap": {},
+    "fnMap": {},
+    "branchMap": {},
+    "s": {},
+    "f": {},
+    "b": {}
+  }
+}
