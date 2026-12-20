@@ -9,6 +9,7 @@ lerna-debug.log*
 
 node_modules
 dist
+dist-e2e
 dist-ssr
 *.local
 
@@ -16,6 +17,11 @@ dist-ssr
 cypress/videos
 cypress/screenshots
 cypress/downloads
+
+# Coverage
+coverage
+coverage-e2e
+.nyc_output
 
 # Editor directories and files
 .vscode/*

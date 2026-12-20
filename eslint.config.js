@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist', 'coverage', 'public']),
+  globalIgnores(['dist', 'dist-e2e', 'coverage', 'coverage-e2e', '.nyc_output', 'public']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [
@@ -25,6 +25,12 @@ export default defineConfig([
     },
     rules: {
       'react-refresh/only-export-components': 'off',
+    },
+  },
+  {
+    files: ['cypress/**/*.js'],
+    languageOptions: {
+      globals: { ...globals.browser, ...globals.mocha, cy: 'readonly', Cypress: 'readonly' },
     },
   },
 ])
