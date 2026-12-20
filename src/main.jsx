@@ -1,7 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+import { BrowserRouter } from 'react-router'
+import { ApolloProvider } from '@apollo/client/react'
+import { apolloClient } from './apollo/client.js'
 import App from './App.jsx'
+import './index.css'
 
 async function enableMocking() {
   const { worker } = await import('./mocks/browser.js')
@@ -14,7 +17,11 @@ enableMocking()
   .then(() => {
     createRoot(document.getElementById('root')).render(
       <StrictMode>
-        <App />
+        <ApolloProvider client={apolloClient}>
+          <BrowserRouter>
+            <App />
+          </BrowserRouter>
+        </ApolloProvider>
       </StrictMode>,
     )
   })

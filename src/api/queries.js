@@ -8,20 +8,19 @@ export const LIBRO_QUERY = gql`
       autor
       ISBN
       genero
-        copias {
+      copias {
+        id
+        estado
+        prestamo {
           id
           estado
-          prestamo {
+          usuario {
             id
-            estado
-            usuario {
-              id
-              nombre
-              email
-            }
-            fechaPrestamo
-            fechaDevolucion
+            nombre
+            email
           }
+          fechaPrestamo
+          fechaDevolucion
         }
       }
     }
